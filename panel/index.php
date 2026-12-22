@@ -78,14 +78,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $r = subir_imagen($_FILES['imagen'] ?? [], $raiz, (string)($_POST['nombre'] ?? 'imagen'));
             echo json_encode(['ruta' => $r[0]]); exit;
         }
-        if ($a === 'traducir') {
-            header('Content-Type: application/json');
-            if (empty($cfg['anthropic_key'])) { http_response_code(400); echo json_encode(['error' => 'La traducción automática no está activada: falta la clave de API en config.php.']); exit; }
-            $es = json_decode((string)($_POST['es'] ?? '{}'), true) ?: [];
-            echo json_encode(['en' => traducir_con_api($cfg['anthropic_key'], $es, 'en'), 'pt' => traducir_con_api($cfg['anthropic_key'], $es, 'pt')]); exit;
-        }
     } catch (Throwable $ex) {
-        if (in_array($a, ['imagen', 'traducir'], true)) { http_response_code(500); header('Content-Type: application/json'); echo json_encode(['error' => $ex->getMessage()]); exit; }
+        if ($a === 'imagen') { http_response_code(500); header('Content-Type: application/json'); echo json_encode(['error' => $ex->getMessage()]); exit; }
         aviso('err', $ex->getMessage()); redir();
     }
     redir();
@@ -200,7 +194,7 @@ textarea{min-height:5.2rem}.fila{display:grid;grid-template-columns:repeat(auto-
 <label>Más fotos <small>(una ruta por línea; las subidas aparecen aquí)</small></label><textarea name="gallery" id="gallery"><?= e((string)($bor['gallery'] ?? implode("\n", $b['gallery'] ?? []))) ?></textarea>
 <label><input type="checkbox" name="featured" value="1" <?= !empty($bor ? ($bor['featured'] ?? '') : ($b['featured'] ?? '')) ? 'checked' : '' ?>> Destacado en la portada</label>
 
-<div class="tabs"><?php foreach ($idiomas as $L => $n): ?><button type="button" class="<?= $L === 'es' ? 'on' : '' ?>" data-tab="<?= $L ?>"><?= $n ?></button><?php endforeach; ?><button type="button" class="sec" id="traducir" style="margin-left:auto">Proponer inglés y portugués desde el español</button></div>
+<div class="tabs"><?php foreach ($idiomas as $L => $n): ?><button type="button" class="<?= $L === 'es' ? 'on' : '' ?>" data-tab="<?= $L ?>"><?= $n ?></button><?php endforeach; ?></div>
 <?php foreach ($idiomas as $L => $n): ?>
 <div class="idioma" data-pane="<?= $L ?>" <?= $L !== 'es' ? 'hidden' : '' ?>>
 <h2><?= $n ?></h2>
@@ -238,15 +232,6 @@ document.getElementById('subir').addEventListener('change', async ev => {
   const img = document.getElementById('img');
   if (!img.value) img.value = j.ruta; else { const g = document.getElementById('gallery'); g.value = (g.value ? g.value + '\n' : '') + j.ruta; }
   alert('Imagen subida: ' + j.ruta);
-});
-document.getElementById('traducir').addEventListener('click', async () => {
-  const q = n => document.querySelector('[name=es_' + n + ']').value;
-  const es = {name: q('name'), tagline: q('tagline'), intro: q('intro'), highlights: q('highlights').split('\n').filter(Boolean), includes: q('includes').split('\n').filter(Boolean), notIncluded: q('notIncluded').split('\n').filter(Boolean), pickup: q('pickup'), notes: q('notes'), meetShort: q('meetShort'), title: q('title'), h1: q('h1'), desc: q('desc')};
-  const fd = new FormData(); fd.append('a', 'traducir'); fd.append('csrf', csrf); fd.append('es', JSON.stringify(es));
-  const r = await fetch('./', { method: 'POST', body: fd }); const j = await r.json();
-  if (j.error) { alert(j.error); return; }
-  for (const L of ['en', 'pt']) for (const k in j[L]) { const el = document.querySelector('[name=' + L + '_' + k + ']'); if (el) el.value = Array.isArray(j[L][k]) ? j[L][k].join('\n') : j[L][k]; }
-  alert('Propuesta lista en inglés y portugués. Revísala antes de publicar.');
 });
 </script>
 <?php endif; ?>
