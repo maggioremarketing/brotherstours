@@ -2,7 +2,7 @@ import{a as e,c as t,d as n,f as r,i,l as a,m as o,n as s,o as c,r as l,s as ee,
       <article class="tour" data-cat="${t.cat}" data-featured="${!!t.featured}" data-winter="${!!t.winter}" style="view-transition-name:t-${t.id}">
         <div class="tour-card">
           <div class="tour-media">
-            <img src="${t.img}" alt="${i(n.name)}" loading="lazy" width="800" height="600">
+            <img src="${t.img}" ${[`/assets/img/andes-invierno.webp`,`/assets/img/cabalgata-costa.webp`,`/assets/img/casas-del-bosque.webp`,`/assets/img/embalse-yeso.webp`,`/assets/img/fauna-isla-lobos.webp`,`/assets/img/papudo-drone-2.webp`,`/assets/img/pinguinos.webp`,`/assets/img/portillo.webp`,`/assets/img/portillo-b.webp`,`/assets/img/treking.webp`,`/assets/img/valparaiso.webp`,`/assets/img/valparaiso-san-luis.webp`,`/assets/img/vinedo.webp`].includes(t.img)?`srcset="${t.img.replace(/\.webp$/,`-800.webp`)} 800w, ${t.img} 1600w" sizes="(min-width: 1000px) 400px, 100vw"`:``} alt="${i(n.name)}" loading="lazy" width="800" height="600">
             <span class="season-tag ${t.winter?`is-winter`:``}">${i(n.season)}</span>
             <span class="alt-tag"><b>${i(n.altLabel)}</b><span>${i(a(`js.asl`))}</span></span>
             ${o?`<button class="tour-play" type="button" data-video="${o}" style="--d:${(e++*.35).toFixed(2)}s" aria-label="${i(a(`js.watch`))}: ${i(n.name)}">${g.play}<span class="tour-play-label" aria-hidden="true">${i(a(`js.watch`))}</span></button>`:``}
