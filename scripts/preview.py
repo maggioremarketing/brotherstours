@@ -25,7 +25,7 @@ shutil.copytree(SRC, OUT, dirs_exist_ok=True, ignore=shutil.ignore_patterns(".ht
 tops = sorted({n.rstrip("/") for n in os.listdir(OUT)}, key=len, reverse=True)
 alt = "|".join(re.escape(t) for t in tops)
 # "/algo" o "/algo/..." entre comillas o dentro de url(), nunca "//" ni rutas ya con prefijo.
-pat = re.compile(r'''(["'(=])/(?=(?:%s)(?:[/"'?#)\s.]|$))''' % alt)
+pat = re.compile(r'''(["'(=`])/(?=(?:%s)(?:[/"'`?#)\s.]|$)|\$\{)''' % alt)
 root = re.compile(r'''(href|action)=(["'])/(["'#?])''')
 
 changed = 0
