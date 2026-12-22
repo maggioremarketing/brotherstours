@@ -1,0 +1,17 @@
+/* Mejoras de diseño (rama maggiore) */
+.tour-body h3{font-weight:700}
+.tour-price b{font-size:2.1rem;line-height:1;color:var(--tinta)}
+.tour-body:after{content:"Ver el tour \2192";margin-top:auto;padding-top:.7rem;color:var(--atardecer);font-weight:600;font-size:.95rem;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+html:lang(en) .tour-body:after{content:"View tour \2192"}
+html:lang(pt) .tour-body:after{content:"Ver passeio \2192"}
+.tour-card:hover .tour-body:after{text-decoration-thickness:2px}
+@media (width<=640px){.tour-price b{font-size:1.6rem}.tour-body:after{padding-top:.3rem;font-size:.88rem}}
+/* Hero editorial en interiores */
+.page-hero{display:flex;align-items:flex-end;min-height:clamp(360px,54svh,560px);padding:clamp(6.5rem,12vw,8.5rem) 0 clamp(1.8rem,4vw,3rem)}
+.page-hero .page-ridge{display:none}
+.page-hero[data-photo]:before{background-position:50% 40%}
+.page-hero[data-photo]:after{background:linear-gradient(to top,#071420f0 0%,#071420a8 30%,#07142038 58%,#07142000 78%),linear-gradient(to bottom,#07142066 0,#07142000 24%)}
+.page-hero h1{font-size:clamp(2.4rem,1.2rem + 4vw,4.6rem);line-height:.96;max-width:20ch}
+.page-hero:not([data-photo]){min-height:0;background:#0f2233;padding-block:clamp(6.5rem,11vw,8rem) clamp(2rem,4vw,3rem)}
+.page-hero .crumbs{color:#ffffffd9}
+@media (width<=640px){.page-hero{min-height:clamp(320px,52svh,440px)}.page-hero:not([data-photo]){min-height:0}}
