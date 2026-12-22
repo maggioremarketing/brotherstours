@@ -24,7 +24,7 @@ const A={'Papudo':'0 m','Valparaíso':'0–300 m','Casablanca':'≈ 250 m','Sant
 const run=()=>{svg.querySelectorAll('.pin').forEach(p=>{const l=p.querySelector('.lbl');const a=A[p.dataset.place];if(!l||!a||p.querySelector('.lbl-alt'))return;
 const t=document.createElementNS('http://www.w3.org/2000/svg','text');t.setAttribute('class','lbl-alt');t.setAttribute('x',l.getAttribute('x'));
 t.setAttribute('y',parseFloat(l.getAttribute('y'))+(p.dataset.place==='Farellones'?-15:15));t.setAttribute('text-anchor',l.getAttribute('text-anchor')||'start');
-t.textContent=es===','?a.replace(/\./g,','):a;p.appendChild(t);});};
+t.textContent=es===','?a.replace(/\./g,','):a;p.appendChild(t);const al=p.getAttribute('aria-label');if(al)p.setAttribute('aria-label',p.textContent.replace(/\s+/g,' ').trim()+'. '+al);});};
 run();new MutationObserver(run).observe(svg,{childList:true,subtree:true});})();
 """
 
