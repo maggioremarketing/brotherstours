@@ -55,11 +55,16 @@ for a in (0, 1000, 2000, 3000):
     lab = "0 m" if a == 0 else f"{a:,}".replace(",", ".") + " m"
     grid += f'<line x1="{PADL}" x2="{W-PADR}" y1="{y:.1f}" y2="{y:.1f}" class="g"/><text x="{PADL-12}" y="{y+5:.1f}" text-anchor="end" class="ax">{lab}</text>'
 
-# etiqueta (anclaje, dx, dy) por punto distinto
+# por punto: (anclaje, dx, dy) del nombre y de la altura (la altura va encima del punto)
 label_pos = {
-    "Papudo": ("start", 12, 26), "Valparaíso": ("end", -12, -4), "Casablanca": ("start", 12, -12),
-    "Santiago": ("middle", 0, -14), "Andes panorámico": ("middle", 0, -16), "Portillo": ("end", -12, -4),
-    "El Yeso": ("middle", 0, 24), "Termas de Colina": ("start", 12, 5),
+    "Papudo": (("start", 12, 26), ("end", 4, -14)),
+    "Valparaíso": (("middle", 0, 28), ("middle", 0, -14)),
+    "Casablanca": (("start", 12, 5), ("start", -4, -14)),
+    "Santiago": (("start", 12, 5), ("middle", 0, -14)),
+    "Andes panorámico": (("end", -12, 5), ("end", 6, -14)),
+    "Portillo": (("end", -12, 5), ("middle", 0, -14)),
+    "El Yeso": (("middle", 0, 26), ("end", 4, -14)),
+    "Termas de Colina": (("start", 12, 5), ("start", -4, -14)),
 }
 pts = [
     ("Papudo", 71.45, 0, "0 m"), ("Valparaíso", 71.62, 150, "0–300 m"), ("Casablanca", 71.42, 250, "250 m"),
@@ -69,11 +74,12 @@ pts = [
 dots = ""
 for name, lon, alt, txt in pts:
     cx, cy = px(lon), py(alt)
-    anc, dx, dy = label_pos[name]
+    (anc, dx, dy), (aanc, adx, ady) = label_pos[name]
     peak = " peak" if name == "Portillo" else ""
     dots += (
         f'<line x1="{cx:.1f}" x2="{cx:.1f}" y1="{cy:.1f}" y2="{py(0):.1f}" class="drop{peak}"/>'
         f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="6" class="dot{peak}"/>'
+        f'<text x="{cx+adx:.1f}" y="{cy+ady:.1f}" text-anchor="{aanc}" class="pa{peak}">{esc(txt)}</text>'
         f'<text x="{cx+dx:.1f}" y="{cy+dy:.1f}" text-anchor="{anc}" class="pl">{esc(name)}</text>'
     )
 CHART = f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Altitud de cada tour según su longitud, del Pacífico a la cordillera">{grid}{dots}<text x="{PADL}" y="{H-12}" class="ax">Pacífico</text><text x="{W-PADR}" y="{H-12}" text-anchor="end" class="ax">Cordillera</text></svg>'
@@ -150,7 +156,8 @@ h2{{font:800 clamp(2.2rem,1rem + 3.6vw,4rem)/.95 var(--disp);text-transform:uppe
 .g{{stroke:var(--line);stroke-width:1}} .ax{{font:500 13px var(--body);fill:var(--ink2)}}
 .drop{{stroke:var(--ink);stroke-width:1;opacity:.28}} .drop.peak{{stroke:var(--accent);opacity:.8}}
 .dot{{fill:var(--ink)}} .dot.peak{{fill:var(--accent)}}
-.pl{{font:600 14px var(--body);fill:var(--ink)}}
+.pl{{font:500 14px var(--body);fill:var(--ink2);paint-order:stroke;stroke:var(--paper);stroke-width:4px}}
+.pa{{font:700 15px var(--body);fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:4px}} .pa.peak{{fill:var(--accent)}}
 /* libro de ruta */
 .ledger{{list-style:none;padding:0;margin-top:2.4rem;border-top:2px solid var(--ink)}}
 .row{{border-bottom:1px solid var(--line)}}
