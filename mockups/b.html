@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Mockup B · Brothers Tours</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Onest:wght@400;500;600&display=swap">
+<style>
+:root{--ink:#0f2233;--ink2:#44576a;--paper:#f3f6f7;--line:#d2dce2;--accent:#c24a22;--wrap:1240px;--pad:clamp(1.1rem,.6rem + 2.4vw,2.5rem);--disp:"Big Shoulders Display","Arial Narrow",sans-serif;--body:Onest,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+body{font:400 1.05rem/1.55 var(--body);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+a{color:inherit} img{display:block;max-width:100%}
+.wrap{width:min(100% - 2*var(--pad),var(--wrap));margin-inline:auto}
+.mk-note{background:#fff;border-bottom:1px solid var(--line);font-size:.85rem;padding:.45rem var(--pad);color:var(--ink2)}
+header.bar{background:var(--ink);color:#fff}
+header.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:1rem}
+.brand{font:800 1.3rem var(--disp);letter-spacing:.04em;text-transform:uppercase;text-decoration:none}
+.bar nav{display:flex;gap:.2rem;font-size:.95rem;font-weight:500} .bar nav a{padding:.6rem .7rem;text-decoration:none}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 1.6rem;background:var(--accent);color:#fff;border-radius:2px;font-weight:600;text-decoration:none}
+/* hero: foto a la izquierda, bloque de tinta plano a la derecha */
+.hero{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);min-height:min(78svh,760px);background:var(--ink);color:#fff}
+.hero .ph{position:relative} .hero .ph img{width:100%;height:100%;object-fit:cover;object-position:34% 45%}
+.hero .tx{padding:clamp(2rem,5vw,4.5rem) clamp(1.5rem,3.5vw,3.5rem);display:flex;flex-direction:column;justify-content:center;gap:1.3rem}
+.hero .k{font-weight:500;color:#ffffffd9}
+.hero h1{font:800 clamp(3rem,1rem + 4.4vw,5.4rem)/.94 var(--disp);text-transform:uppercase}
+.hero p.l{max-width:34ch;color:#fff}
+.hero .go{display:flex;gap:1.6rem;align-items:center;flex-wrap:wrap}
+.hero .go a.t{color:#fff;text-underline-offset:6px}
+.hero .r{border-top:1px solid #ffffff40;padding-top:1rem;font-size:.95rem;color:#ffffffd9}
+/* tira de altitudes */
+.strip{background:var(--ink);color:#fff;border-top:1px solid #ffffff22}
+.strip ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,1fr)}
+.strip li{padding:1.4rem 1rem 1.5rem 0;border-left:1px solid #ffffff2e;padding-left:1.1rem}
+.strip li:first-child{border-left:0;padding-left:0}
+.strip b{display:block;font:800 clamp(2.4rem,1rem + 3.6vw,4.2rem)/.9 var(--disp)} .strip b small{font:500 .9rem var(--body);margin-left:.3rem;opacity:.75}
+.strip span{font-size:.95rem;opacity:.85}
+.strip li.top b{color:#fff;box-shadow:inset 0 -6px 0 var(--accent);width:fit-content}
+/* secciones */
+section{padding-block:clamp(3rem,6vw,5.5rem)}
+.eb{font-weight:500;color:var(--ink2);margin-bottom:.8rem}
+h2{font:800 clamp(2.2rem,1rem + 3.6vw,4rem)/.95 var(--disp);text-transform:uppercase;max-width:18ch}
+.lede{max-width:52ch;color:var(--ink2);margin-top:1rem}
+/* gráfico */
+.chart{margin-top:2.2rem;border-top:1px solid var(--ink);padding-top:1rem}
+.chart svg{width:100%;height:auto}
+.g{stroke:var(--line);stroke-width:1} .ax{font:500 13px var(--body);fill:var(--ink2)}
+.drop{stroke:var(--ink);stroke-width:1;opacity:.28} .drop.peak{stroke:var(--accent);opacity:.8}
+.dot{fill:var(--ink)} .dot.peak{fill:var(--accent)}
+.pl{font:600 14px var(--body);fill:var(--ink)}
+/* libro de ruta */
+.ledger{list-style:none;padding:0;margin-top:2.4rem;border-top:2px solid var(--ink)}
+.row{border-bottom:1px solid var(--line)}
+.row a{display:grid;grid-template-columns:minmax(9rem,13rem) minmax(0,1fr) 11rem 11rem 180px;gap:1.6rem;align-items:center;padding:1.2rem 0;text-decoration:none}
+.row a:hover{background:#fff}
+.alt b{display:block;font:800 clamp(2.6rem,1.4rem + 3vw,4.4rem)/.9 var(--disp);font-variant-numeric:tabular-nums}
+.alt i{font:500 .85rem var(--body);font-style:normal;color:var(--ink2)}
+.row.is-range .alt b{font-size:clamp(1.9rem,1rem + 1.5vw,2.7rem);white-space:nowrap}
+.row.is-peak .alt b{box-shadow:inset 0 -6px 0 var(--accent);width:fit-content}
+.what{display:grid;gap:.15rem} .what small{color:var(--ink2);font-size:.85rem}
+.what strong{font:800 1.7rem/1 var(--disp);text-transform:uppercase} .what em{font-style:normal;color:var(--ink2);font-size:.98rem}
+.meta{font-size:.92rem;color:var(--ink2)} .price{font-weight:600}
+.row img{width:180px;height:120px;object-fit:cover;border-radius:2px}
+/* cita */
+.quote{background:var(--ink);color:#fff}
+.quote .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,5vw,5rem);align-items:end}
+.n{font:800 clamp(7rem,4rem + 12vw,15rem)/.8 var(--disp)}
+.n small{display:block;font:500 1rem/1.4 var(--body);margin-top:1rem;opacity:.85}
+blockquote p{font:600 clamp(1.5rem,1rem + 1.6vw,2.4rem)/1.2 var(--body);max-width:30ch}
+blockquote footer{margin-top:1.4rem;opacity:.8;font-size:.95rem}
+/* nosotros */
+.about .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(2rem,5vw,5rem);align-items:start}
+.about figure img{width:100%;aspect-ratio:9/12;object-fit:cover;object-position:50% 30%;border-radius:2px}
+.about figcaption{font-size:.85rem;color:var(--ink2);margin-top:.6rem}
+.about h2{max-width:16ch}
+.pull{font:800 clamp(1.4rem,1rem + 1.2vw,2rem)/1.05 var(--disp);text-transform:uppercase;margin-top:1.6rem;max-width:26ch}
+.team{list-style:none;padding:0;margin-top:2rem;border-top:1px solid var(--ink)}
+.team li{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.team span{color:var(--ink2)}
+/* videos */
+.vids .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(2rem,5vw,5rem);align-items:start}
+.player{position:relative;display:block} .player img{width:100%;aspect-ratio:9/14;object-fit:cover;border-radius:2px}
+.player b{position:absolute;left:1rem;bottom:1rem;display:grid;place-items:center;width:56px;height:56px;background:var(--accent);color:#fff;border-radius:2px;font-size:1.3rem}
+.vl{list-style:none;padding:0;margin-top:1.6rem;border-top:2px solid var(--ink)}
+.vl a{display:grid;grid-template-columns:7rem 1fr auto;gap:1rem;align-items:baseline;padding:1rem 0;border-bottom:1px solid var(--line);text-decoration:none}
+.vl small{color:var(--ink2)} .vl strong{font:800 1.35rem/1.05 var(--disp);text-transform:uppercase} .vl span{font-weight:600}
+/* como reservar */
+.how dl{margin-top:2rem;border-top:2px solid var(--ink)}
+.how div{display:grid;grid-template-columns:14rem 1fr;gap:2rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.how dt{font:800 1.5rem/1 var(--disp);text-transform:uppercase} .how dd{color:var(--ink2);max-width:60ch}
+.close{background:var(--ink);color:#fff} .close .wrap{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.close h2{max-width:16ch}
+@media (max-width:1080px){
+  .hero{grid-template-columns:1fr} .hero .ph{aspect-ratio:16/10} .hero .tx{padding-block:1.6rem 2.4rem}
+  .row a{grid-template-columns:minmax(7rem,9rem) minmax(0,1fr) 150px;gap:1rem} .row .meta,.row .price{grid-column:2} .row img{grid-column:3;grid-row:1/4;width:150px;height:100px}
+  .quote .wrap,.about .wrap,.vids .wrap{grid-template-columns:1fr}
+  .how div{grid-template-columns:1fr;gap:.3rem} .bar nav{display:none}
+}
+@media (max-width:640px){
+  .strip ul{grid-template-columns:repeat(2,1fr)} .strip li:nth-child(odd){border-left:0;padding-left:0}
+  .row a{grid-template-columns:1fr 96px} .row .alt,.row .what,.row .meta,.row .price{grid-column:1} .row img{grid-column:2;grid-row:1/3;width:96px;height:96px}
+  .vl a{grid-template-columns:1fr auto} .vl small{display:none}
+}
+</style></head><body>
+<div class="mk-note">Mockup de la dirección B, solo portada. Textos, precios, altitudes y reseñas son los del sitio actual; solo cambia la presentación. No es el sitio.</div>
+<header class="bar"><div class="wrap"><a class="brand" href="#">Brothers Tours</a>
+<nav><a href="#tours">Tours</a><a href="#videos">Videos</a><a href="#nosotros">Nosotros</a><a href="#resenas">Reseñas</a><a href="#">Sustentabilidad</a><a href="#">Blog</a><a href="#contacto">Contacto</a></nav>
+<a class="btn" href="#contacto">Reservar</a></div></header>
+
+<div class="hero">
+  <div class="ph"><img src="../public_html/assets/img/embalse-yeso.webp" alt="Grupo de Brothers Tours frente al Embalse El Yeso, con la cordillera nevada de fondo" width="1600" height="900"></div>
+  <div class="tx">
+    <p class="k">Tours desde Santiago de Chile</p>
+    <h1>De la costa a la cordillera en un día</h1>
+    <p class="l">Pingüinos en el Pacífico, viñas en Casablanca y lagunas a 2.880 metros. Salimos desde Santiago con grupos pequeños y guías que conocen cada curva.</p>
+    <div class="go"><a class="btn" href="#tours">Ver los 9 tours</a><a class="t" href="#">Hablemos por WhatsApp</a></div>
+    <p class="r">Excelente · 127 reseñas en Google</p>
+  </div>
+</div>
+<div class="strip"><div class="wrap"><ul>
+  <li><b>0<small>m</small></b><span>Papudo</span></li>
+  <li><b>250<small>m</small></b><span>Casablanca</span></li>
+  <li><b>570<small>m</small></b><span>Santiago</span></li>
+  <li><b>2.500<small>m</small></b><span>Embalse El Yeso</span></li>
+  <li class="top"><b>2.880<small>m</small></b><span>Portillo</span></li>
+</ul></div></div>
+
+<section id="tours"><div class="wrap">
+  <p class="eb">Tours disponibles</p>
+  <h2>Tours de día completo desde Santiago</h2>
+  <p class="lede">9 experiencias desde Santiago: excursiones de día completo y un recorrido a pie por el centro histórico.</p>
+  <div class="chart"><svg viewBox="0 0 1240 330" role="img" aria-label="Altitud de cada tour según su longitud, del Pacífico a la cordillera"><line x1="70" x2="1220" y1="284.0" y2="284.0" class="g"/><text x="58" y="289.0" text-anchor="end" class="ax">0 m</text><line x1="70" x2="1220" y1="198.7" y2="198.7" class="g"/><text x="58" y="203.7" text-anchor="end" class="ax">1.000 m</text><line x1="70" x2="1220" y1="113.3" y2="113.3" class="g"/><text x="58" y="118.3" text-anchor="end" class="ax">2.000 m</text><line x1="70" x2="1220" y1="28.0" y2="28.0" class="g"/><text x="58" y="33.0" text-anchor="end" class="ax">3.000 m</text><line x1="246.9" x2="246.9" y1="284.0" y2="284.0" class="drop"/><circle cx="246.9" cy="284.0" r="6" class="dot"/><text x="258.9" y="310.0" text-anchor="start" class="pl">Papudo</text><line x1="146.7" x2="146.7" y1="271.2" y2="284.0" class="drop"/><circle cx="146.7" cy="271.2" r="6" class="dot"/><text x="134.7" y="267.2" text-anchor="end" class="pl">Valparaíso</text><line x1="264.6" x2="264.6" y1="262.7" y2="284.0" class="drop"/><circle cx="264.6" cy="262.7" r="6" class="dot"/><text x="276.6" y="250.7" text-anchor="start" class="pl">Casablanca</text><line x1="718.7" x2="718.7" y1="235.4" y2="284.0" class="drop"/><circle cx="718.7" cy="235.4" r="6" class="dot"/><text x="718.7" y="221.4" text-anchor="middle" class="pl">Santiago</text><line x1="913.3" x2="913.3" y1="66.4" y2="284.0" class="drop"/><circle cx="913.3" cy="66.4" r="6" class="dot"/><text x="913.3" y="50.4" text-anchor="middle" class="pl">Andes panorámico</text><line x1="1025.4" x2="1025.4" y1="38.2" y2="284.0" class="drop peak"/><circle cx="1025.4" cy="38.2" r="6" class="dot peak"/><text x="1013.4" y="34.2" text-anchor="end" class="pl">Portillo</text><line x1="1053.1" x2="1053.1" y1="70.7" y2="284.0" class="drop"/><circle cx="1053.1" cy="70.7" r="6" class="dot"/><text x="1053.1" y="94.7" text-anchor="middle" class="pl">El Yeso</text><line x1="1113.8" x2="1113.8" y1="70.7" y2="284.0" class="drop"/><circle cx="1113.8" cy="70.7" r="6" class="dot"/><text x="1125.8" y="75.7" text-anchor="start" class="pl">Termas de Colina</text><text x="70" y="318" class="ax">Pacífico</text><text x="1220" y="318" text-anchor="end" class="ax">Cordillera</text></svg></div>
+  <ol class="ledger">
+    <li class="row"><a href="https://brotherstours.cl/zapallar-papudo-pinguinos-de-humboldt-y-cabalgata/">
+      <span class="alt"><b>0</b><i>m s.n.m.</i></span>
+      <span class="what"><small>Costa y fauna</small><strong>Papudo: cabalgata costera y pingüinos</strong><em>Pingüinos de Humboldt y cabalgata frente al Pacífico</em></span>
+      <span class="meta">≈ 2 h desde Santiago</span>
+      <span class="price">Desde US$100 por adulto</span>
+      <img src="../public_html/assets/img/papudo-costa-1.webp" alt="" width="180" height="120" loading="lazy">
+    </a></li>
+    <li class="row"><a href="https://brotherstours.cl/tour-papudo-invierno-pinguinos/">
+      <span class="alt"><b>0</b><i>m s.n.m.</i></span>
+      <span class="what"><small>Costa y fauna</small><strong>Papudo de invierno: pingüinos y cabalgata</strong><em>Navegación a Isla Lobos y cabalgata frente al Pacífico, para tu grupo</em></span>
+      <span class="meta">≈ 2 h desde Santiago</span>
+      <span class="price">Desde US$95 por grupo</span>
+      <img src="../public_html/assets/img/pinguinos.webp" alt="" width="180" height="120" loading="lazy">
+    </a></li>
+    <li class="row is-range"><a href="https://brotherstours.cl/valparaiso-vina-del-mar/">
+      <span class="alt"><b>0–300</b><i>m s.n.m.</i></span>
+      <span class="what"><small>Ciudad</small><strong>Valparaíso + Viña del Mar</strong><em>Cerros bohemios y la Ciudad Jardín en un solo día</em></span>
+      <span class="meta">≈ 1 h 40 desde Santiago</span>
+      <span class="price">Desde US$90 por adulto</span>
+      <img src="../public_html/assets/img/valparaiso.webp" alt="" width="180" height="120" loading="lazy">
+    </a></li>
+    <li class="row"><a href="https://brotherstours.cl/wine-tasting-casablanca/">
+      <span class="alt"><b>≈ 250</b><i>m s.n.m.</i></span>
+      <span class="what"><small>Viñedos</small><strong>Wine tasting Casablanca</strong><em>Veramonte y Casas del Bosque, en el valle de los blancos frescos</em></span>
+      <span class="meta">≈ 1 h desde Santiago</span>
+      <span class="price">Desde US$200 por adulto</span>
+      <img src="../public_html/assets/img/casas-del-bosque.webp" alt="" width="180" height="120" loading="lazy">
+    </a></li>
+    <li class="row"><a href="https://brotherstours.cl/tour-santiago-a-pie/">
+      <span class="alt"><b>570</b><i>m s.n.m.</i></span>
+      <span class="what"><small>Ciudad</small><strong>Santiago a pie: historia y cultura</strong><em>Medio día por el centro histórico, de Plaza de Armas a Lastarria</em></span>
+      <span class="meta">Encuentro en Plaza de Armas</span>
+      <span class="price">Desde US$27 por adulto</span>
+      <img src="../public_html/assets/img/walking-1.webp" alt="" width="180" height="120" loading="lazy">
+    </a></li>
+    <li class="row is-range"><a href="https://brotherstours.cl/andes-panoramico/">
+      <span class="alt"><b>2.400–2.700</b><i>m s.n.m.</i></span>
+      <span class="what"><small>Montaña</small><strong>Andes panorámico</strong><em>Tu primer día en la nieve, muy cerca de Santiago</em></span>
+      <span class="meta">≈ 1 h 30 desde Santiago</span>
+      <span class="price">Desde US$60 por adulto</span>
+      <img src="../public_html/assets/img/andes-invierno.webp" alt="" width="180" height="120" loading="lazy">
+    </a></li>
+    <li class="row"><a href="https://brotherstours.cl/tour-embalse-el-yeso/">
+      <span class="alt"><b>≈ 2.500</b><i>m s.n.m.</i></span>
+      <span class="what"><small>Montaña</small><strong>Embalse El Yeso + picnic</strong><em>La joya turquesa del Cajón del Maipo</em></span>
+      <span class="meta">≈ 2 h 30 desde Santiago</span>
+      <span class="price">Desde US$55 por adulto</span>
+      <img src="../public_html/assets/img/embalse-yeso.webp" alt="" width="180" height="120" loading="lazy">
+    </a></li>
+    <li class="row"><a href="https://brotherstours.cl/tour-el-yeso-termas-de-colina/">
+      <span class="alt"><b>≈ 2.500</b><i>m s.n.m.</i></span>
+      <span class="what"><small>Montaña</small><strong>El Yeso + Termas de Colina</strong><em>Embalse, pozones termales y picnic en un mismo día</em></span>
+      <span class="meta">≈ 3 h desde Santiago</span>
+      <span class="price">Desde US$95 por adulto</span>
+      <img src="../public_html/assets/img/termas-colina.webp" alt="" width="180" height="120" loading="lazy">
+    </a></li>
+    <li class="row is-peak"><a href="https://brotherstours.cl/tour-portillo-laguna-del-inca/">
+      <span class="alt"><b>2.880</b><i>m s.n.m.</i></span>
+      <span class="what"><small>Montaña</small><strong>Portillo + Laguna del Inca</strong><em>La leyenda de los Andes, junto a la frontera con Argentina</em></span>
+      <span class="meta">≈ 2 h 30 desde Santiago</span>
+      <span class="price">Desde US$80 por adulto</span>
+      <img src="../public_html/assets/img/portillo.webp" alt="" width="180" height="120" loading="lazy">
+    </a></li>
+  </ol>
+</div></section>
+
+<section class="quote" id="resenas"><div class="wrap">
+  <p class="n" aria-label="127 reseñas en Google">127<small>reseñas en Google · Excelente</small></p>
+  <blockquote><p>“Ver los pingüinos fue algo muy especial y emocionante. Todo estuvo bien organizado; la guía Nati fue un amor, muy cercana y siempre atenta. Y el chofer, un 7 también.”</p>
+  <footer>Madais Molina · Zapallar + Papudo · Google · 06/02/2026</footer></blockquote>
+</div></section>
+
+<section class="about" id="nosotros"><div class="wrap">
+  <figure><img src="../public_html/assets/video/Qd_mnvuu1BM-v.webp" alt="" width="540" height="960"><figcaption>Foto provisoria (video del sitio). Falta el retrato de los hermanos.</figcaption></figure>
+  <div>
+    <p class="eb">Nosotros</p>
+    <h2>Agencia de turismo chilena, de dos hermanos</h2>
+    <p class="lede">Philippe y Juan de Dios Du Monceau fundaron Brothers Tours para mostrar la zona central de Chile como la recorren ellos: en grupos pequeños, sin apuro y con guías comprometidos. Cada ruta combina paisaje, actividad al aire libre y comida local.</p>
+    <p class="pull">Crear experiencias que conecten a las personas con la naturaleza, la cultura y la historia local.</p>
+    <ul class="team"><li>Philippe Du Monceau <span>CEO y cofundador</span></li><li>Juan de Dios Du Monceau <span>Gerente y cofundador</span></li><li>Natalia Vergara <span>Jefa de operaciones y guía</span></li><li>Maximiliano Villalba <span>Fotógrafo y biólogo</span></li></ul>
+  </div>
+</div></section>
+
+<section class="vids" id="videos" style="background:#fff"><div class="wrap">
+  <a class="player" href="https://www.youtube.com/watch?v=X4M6JHCF96A"><img src="../public_html/assets/video/X4M6JHCF96A-v.webp" alt="Video: Embalse El Yeso, la joya del Cajón del Maipo" width="540" height="960"><b>▶</b></a>
+  <div>
+    <p class="eb">Míralo antes de ir</p>
+    <h2>Videos de nuestros tours en Chile</h2>
+    <p class="lede">Videos reales de nuestras salidas, grabados por el equipo.</p>
+    <ul class="vl"><li><a href="https://www.youtube.com/watch?v=X4M6JHCF96A"><small>Montaña</small><strong>Embalse El Yeso, la joya del Cajón del Maipo</strong><span>Desde US$55</span></a></li><li><a href="https://www.youtube.com/watch?v=1IGYCi15ZgA"><small>Costa</small><strong>Zapallar &amp; Papudo: pingüinos de Humboldt y cabalgata</strong><span>Desde US$100</span></a></li><li><a href="https://www.youtube.com/watch?v=zyk3VhBa5gk"><small>Montaña</small><strong>Portillo &amp; Laguna del Inca</strong><span>Desde US$80</span></a></li><li><a href="https://www.youtube.com/watch?v=G2KUGzOZFso"><small>Invierno</small><strong>Andes panorámico: la cordillera como nunca</strong><span>Desde US$60</span></a></li><li><a href="https://www.youtube.com/watch?v=OIZ9dGo8AGA"><small>Viñedos</small><strong>Tour viñedos: Maipo &amp; Casablanca</strong><span>Desde US$200</span></a></li></ul>
+  </div>
+</div></section>
+
+<section class="how"><div class="wrap">
+  <p class="eb">Cómo funciona</p>
+  <h2>Cómo reservar tu tour en dos minutos</h2>
+  <dl>
+    <div><dt>Elige tu tour</dt><dd>Reserva en línea en la ficha del tour, o escríbenos por WhatsApp si quieres ayuda para decidir.</dd></div>
+    <div><dt>Paga seguro</dt><dd>Varias opciones de pago en una plataforma segura, en pesos chilenos o con tarjeta internacional.</dd></div>
+    <div><dt>Recibe la confirmación</dt><dd>Te llega un correo con la hora y el punto de encuentro, o la recogida en tu hotel.</dd></div>
+    <div><dt>Disfruta el día</dt><dd>Nosotros manejamos. Tú miras por la ventana, sacas fotos y vuelves con historias.</dd></div>
+  </dl>
+</div></section>
+
+<section class="close" id="contacto"><div class="wrap"><div><p class="eb" style="color:#ffffffbf">Reserva / Contacto</p><h2>Reserva tu tour desde Santiago</h2></div><a class="btn" href="#">Reservar</a></div></section>
+</body></html>
