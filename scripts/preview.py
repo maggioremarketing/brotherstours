@@ -40,9 +40,9 @@ for d, _, files in os.walk(OUT):
         n = root.sub(lambda m: f'{m.group(1)}={m.group(2)}{PREFIX}/{m.group(3)}', n)
         if f.endswith(".js"):
             # Base de rutas por idioma: en español es "" y luego se antepone "/slug/"; debe llevar el prefijo.
-            viejo = "=e===`es`?``:`" + PREFIX + "/${e}`"
+            viejo = ">e===`es`?``:`" + PREFIX + "/${e}`"
             if viejo in n:
-                n = n.replace(viejo, "=e===`es`?`" + PREFIX + "`:`" + PREFIX + "/${e}`")
+                n = n.replace(viejo, ">e===`es`?`" + PREFIX + "`:`" + PREFIX + "/${e}`")
                 base_es += 1
         if f.endswith(".html"):
             # El selector de idioma navega a la ruta de los <link hreflang>: que apunte a la vista previa.
