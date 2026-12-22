@@ -140,6 +140,7 @@ function render(string $dir, array $sitio, array $ui, array $seo, string $id, st
          'offers' => ['@type' => 'Offer', 'price' => $t['price']['from'], 'priceCurrency' => 'USD', 'url' => $reserva_url ?? $url,
                       'availability' => 'https://schema.org/InStock', 'seller' => ['@id' => SITIO . '/#agency']],
          'provider' => ['@type' => 'TravelAgency', '@id' => SITIO . '/#agency', 'name' => 'Brothers Tours', 'url' => SITIO . '/']],
+        ...(($vo = video_ld($dir, $t, $S, $L, $url)) ? [$vo] : []),
         ['@type' => 'FAQPage', 'inLanguage' => ['es'=>'es-CL','en'=>'en','pt'=>'pt-BR'][$L],
          'mainEntity' => array_map(fn($q) => ['@type' => 'Question', 'name' => $q[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $q[1]]], $faq)],
         ['@type' => 'BreadcrumbList', 'itemListElement' => [
@@ -181,6 +182,7 @@ function render(string $dir, array $sitio, array $ui, array $seo, string $id, st
         $g .= '<img src="' . $f . '"' . ($tiene800 ? ' srcset="' . $w800 . ' 800w, ' . $f . ' 1600w" sizes="(min-width: 1000px) 400px, 100vw"' : '') . ' alt="' . ha($alt) . '" loading="' . ($n === 0 ? 'eager' : 'lazy') . '" decoding="async" width="800" height="600">';
     }
     $m .= $g . '</div>';
+    $m .= video_html($dir, $t, $S, $L);
     $m .= '<h2 id="tp-faq-title" data-i18n="tp.faq">' . h(T($ui, $L, 'tp.faq')) . '</h2><div class="faq tp-faq" data-tour-faq="">';
     foreach ($faq as $n => $q) $m .= '<details' . ($n === 0 ? ' open=""' : '') . '><summary>' . h($q[0]) . '</summary><p>' . h($q[1]) . '</p></details>';
     $m .= '</div>';
@@ -245,4 +247,42 @@ if (PHP_SAPI === 'cli' && ($argv[1] ?? '') === 'probar') {
         if (($argv[3] ?? '') === 'uno') break 2;
     }
     echo "iguales $ok, distintas $mal\n";
+}
+
+function video_meta(string $dir, ?string $id): ?array {
+    if (!$id || !preg_match('/^[A-Za-z0-9_-]{6,20}$/', $id)) return null;
+    $f = "$dir/datos/videos.json";
+    $m = is_file($f) ? (json_decode(file_get_contents($f), true) ?: []) : [];
+    return $m[$id] ?? [];
+}
+
+function video_poster(string $dir, string $id): string {
+    $loc = '/assets/video/' . $id . '.webp';
+    return is_file(raiz_web($dir) . $loc) ? $loc : 'https://i.ytimg.com/vi/' . $id . '/hqdefault.jpg';
+}
+
+function video_ld(string $dir, array $t, array $S, string $L, string $url): ?array {
+    $id = $t['video'] ?? null; $m = video_meta($dir, $id);
+    if ($m === null || empty($m['date']) || empty($m['dur'])) return null;
+    $poster = video_poster($dir, $id);
+    $d = ['@type' => 'VideoObject', '@id' => $url . '#video', 'name' => $S['h1'], 'description' => $S['desc'],
+          'thumbnailUrl' => (strpos($poster, 'http') === 0 ? $poster : SITIO . $poster),
+          'uploadDate' => $m['date'], 'duration' => $m['dur'],
+          'embedUrl' => 'https://www.youtube.com/embed/' . $id,
+          'inLanguage' => ['es'=>'es-CL','en'=>'en','pt'=>'pt-BR'][$L],
+          'publisher' => ['@id' => SITIO . '/#agency']];
+    return $d;
+}
+
+function video_html(string $dir, array $t, array $S, string $L): string {
+    $id = $t['video'] ?? null;
+    if (video_meta($dir, $id) === null) return '';
+    $tit = ['es' => 'El tour en video', 'en' => 'The tour on video', 'pt' => 'O passeio em vídeo'][$L];
+    $play = ['es' => 'Reproducir video', 'en' => 'Play video', 'pt' => 'Reproduzir vídeo'][$L];
+    $poster = video_poster($dir, $id);
+    $o = '<h2>' . h($tit) . '</h2><div class="tp-video"><button type="button" class="tp-video-btn" data-yt="' . ha($id) . '" aria-label="' . ha($play . ': ' . $S['h1']) . '">';
+    $o .= '<img src="' . $poster . '" alt="' . ha($S['h1']) . '" loading="lazy" decoding="async" width="960" height="540"><span class="tp-video-play" aria-hidden="true"></span></button></div>';
+    $o .= '<style>.tp-video{position:relative;aspect-ratio:16/9;margin-top:1rem;border-radius:var(--r-md);overflow:hidden;background:#111}.tp-video-btn,.tp-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:none;cursor:pointer}.tp-video-btn img{width:100%;height:100%;object-fit:cover;display:block}.tp-video-play{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(0,0,0,.62);box-shadow:0 0 0 2px #fff}.tp-video-play:after{content:"";position:absolute;left:29px;top:21px;border-left:22px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent}.tp-video-btn:hover .tp-video-play,.tp-video-btn:focus-visible .tp-video-play{background:rgba(0,0,0,.82)}.tp-video-btn:focus-visible{outline:3px solid #fff;outline-offset:-6px}</style>';
+    $o .= '<script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".tp-video-btn");if(!b)return;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.yt+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label");b.parentNode.replaceChild(f,b)});</script>';
+    return $o;
 }
