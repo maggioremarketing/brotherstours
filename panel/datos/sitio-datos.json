@@ -1,0 +1,1033 @@
+{
+ "whatsapp": "56968696226",
+ "metaPixel": "453518834471234",
+ "gtm": "GTM-MXDVNH92",
+ "email": "reserva@brotherstours.cl",
+ "bokun": "https://widgets.bokun.io/online-sales/6faef011-bc86-4875-a059-bf962205fca1/experience/",
+ "priceDate": "2026-09-11",
+ "categories": [
+  {
+   "id": "all",
+   "label": "Todos"
+  },
+  {
+   "id": "montana",
+   "label": "Montaña"
+  },
+  {
+   "id": "costa",
+   "label": "Costa y fauna"
+  },
+  {
+   "id": "vino",
+   "label": "Viñedos"
+  },
+  {
+   "id": "ciudad",
+   "label": "Ciudad"
+  }
+ ],
+ "tours": [
+  {
+   "id": "papudo-costa",
+   "groupLabel": {
+    "es": "Cabalgata costera",
+    "en": "Coastal ride",
+    "pt": "Cavalgada costeira"
+   },
+   "name": {
+    "es": "Papudo: cabalgata costera y pingüinos",
+    "en": "Papudo Coastal Ride & Penguins",
+    "pt": "Papudo: cavalgada costeira e pinguins"
+   },
+   "tagline": {
+    "es": "Pingüinos de Humboldt y cabalgata frente al Pacífico",
+    "en": "Humboldt penguins and a horseback ride above the Pacific",
+    "pt": "Pinguins-de-humboldt e cavalgada de frente para o Pacífico"
+   },
+   "cat": "costa",
+   "catLabel": "Costa y fauna",
+   "alt": 0,
+   "altLabel": "0 m",
+   "lon": 71.44,
+   "coords": "32°30′S 71°27′O",
+   "km": 170,
+   "drive": "≈ 2 h",
+   "season": "Todo el año",
+   "img": "/assets/img/papudo-costa-1.webp",
+   "gallery": [
+    "/assets/img/papudo-costa-2.webp",
+    "/assets/img/papudo-costa-3.webp"
+   ],
+   "bokun": "1108748",
+   "video": "1IGYCi15ZgA",
+   "featured": true,
+   "price": {
+    "from": 100,
+    "per": "adult"
+   },
+   "duration": "10 h",
+   "langs": "ES · EN · PT · FR",
+   "groupMax": 20,
+   "ages": "3–70",
+   "ta": "https://www.tripadvisor.com/AttractionProductReview-g294305-d33995074-Zapallar_and_Papudo_Tour_with_Penguins_and_Horseback_Riding-Santiago_Santiago_Metr.html",
+   "intro": {
+    "es": "Navega hacia Isla Cachagua para ver pingüinos de Humboldt, lobos marinos y aves costeras en su hábitat. Después, cambia el bote por las riendas: cabalgata guiada por la costa de Papudo, con el océano de fondo.",
+    "en": "Sail out to Cachagua Island to see Humboldt penguins, sea lions and coastal birds in their natural habitat. Then swap the boat for the saddle: a guided horseback ride along the Papudo coast, with the ocean as a backdrop.",
+    "pt": "Navegue até a Ilha Cachagua para ver pinguins-de-humboldt, lobos-marinhos e aves costeiras em seu habitat. Depois, troque o barco pelas rédeas: cavalgada guiada pela costa de Papudo, com o oceano ao fundo."
+   },
+   "highlights": {
+    "es": [
+     "Navegación de 1 hora alrededor de Isla Cachagua",
+     "Pingüinos de Humboldt, lobos marinos y aves costeras",
+     "Cabalgata guiada de 1 h 30 por la costa de Papudo: caballos mansos, no necesitas experiencia",
+     "Tiempo libre en la playa de Papudo para almorzar pescados y mariscos"
+    ],
+    "en": [
+     "One-hour boat ride around Cachagua Island",
+     "Humboldt penguins, sea lions and coastal birds",
+     "1.5-hour guided horseback ride along the Papudo coast: calm horses, no experience needed",
+     "Free time on Papudo beach for a seafood lunch"
+    ],
+    "pt": [
+     "Navegação de 1 hora ao redor da Ilha Cachagua",
+     "Pinguins-de-humboldt, lobos-marinhos e aves costeiras",
+     "Cavalgada guiada de 1h30 pela costa de Papudo: cavalos mansos, sem necessidade de experiência",
+     "Tempo livre na praia de Papudo para almoçar peixes e frutos do mar"
+    ]
+   },
+   "includes": {
+    "es": [
+     "Traslado privado ida y vuelta",
+     "Navegación a Isla Cachagua, con entrada",
+     "Cabalgata con guía",
+     "Guía profesional durante toda la jornada"
+    ],
+    "en": [
+     "Private round-trip transport",
+     "Boat ride to Cachagua Island, admission included",
+     "Guided horseback ride",
+     "Professional guide for the whole day"
+    ],
+    "pt": [
+     "Transporte privado de ida e volta",
+     "Passeio de barco à Ilha Cachagua, com entrada",
+     "Cavalgada com guia",
+     "Guia profissional durante todo o dia"
+    ]
+   },
+   "notIncluded": {
+    "es": [
+     "Almuerzo"
+    ],
+    "en": [
+     "Lunch"
+    ],
+    "pt": [
+     "Almoço"
+    ]
+   },
+   "pickup": {
+    "es": "Recogida en tu hotel entre 7:00 y 7:30, en Providencia, Las Condes y Santiago Centro.",
+    "en": "Hotel pickup between 7:00 and 7:30 a.m. in Providencia, Las Condes and Santiago Centro.",
+    "pt": "Busca no hotel entre 7h e 7h30, em Providencia, Las Condes e Santiago Centro."
+   },
+   "notes": {
+    "es": "No recomendado para embarazadas ni personas propensas al mareo. Peso máximo para la cabalgata: 120 kg.",
+    "en": "Not recommended for pregnant travellers or people prone to dizziness. Maximum rider weight: 120 kg.",
+    "pt": "Não recomendado para gestantes nem pessoas propensas a tontura. Peso máximo para a cavalgada: 120 kg."
+   }
+  },
+  {
+   "id": "zapallar-papudo",
+   "name": "Zapallar + Papudo",
+   "tagline": "Pingüinos de Humboldt y cabalgata frente al Pacífico",
+   "cat": "costa",
+   "catLabel": "Costa y fauna",
+   "alt": 0,
+   "altLabel": "0 m",
+   "lon": 71.47,
+   "coords": "32°33′S 71°28′O",
+   "km": 170,
+   "drive": "≈ 2 h",
+   "season": "Todo el año",
+   "img": "/assets/img/cabalgata-costa.webp",
+   "gallery": [
+    "/assets/img/pinguinos.webp",
+    "/assets/img/papudo-drone-2.webp"
+   ],
+   "bokun": "1108748",
+   "video": null,
+   "active": false,
+   "replacedBy": "papudo-costa",
+   "price": {
+    "from": 225,
+    "per": "adult"
+   },
+   "duration": "10 h",
+   "langs": "ES · EN · PT · FR",
+   "groupMax": 12,
+   "ages": "5–80",
+   "ta": "https://www.tripadvisor.com/AttractionProductReview-g294305-d33995074-Zapallar_and_Papudo_Tour_with_Penguins_and_Horseback_Riding-Santiago_Santiago_Metr.html",
+   "intro": "Navega hacia Isla Cachagua para ver pingüinos de Humboldt, lobos marinos y aves costeras en su hábitat. Después, cambia el bote por las riendas: cabalgata guiada por la costa de Papudo, con el océano de fondo.",
+   "highlights": {
+    "es": [
+     "Navegación de 1 hora alrededor de Isla Cachagua",
+     "Pingüinos de Humboldt, lobos marinos y aves costeras",
+     "Cabalgata guiada de 1 h 30 por la costa de Papudo: caballos mansos, no necesitas experiencia",
+     "Tiempo libre en la playa de Papudo para almorzar pescados y mariscos"
+    ],
+    "en": [
+     "One-hour boat ride around Cachagua Island",
+     "Humboldt penguins, sea lions and coastal birds",
+     "1.5-hour guided horseback ride along the Papudo coast: calm horses, no experience needed",
+     "Free time on Papudo beach for a seafood lunch"
+    ],
+    "pt": [
+     "Navegação de 1 hora ao redor da Ilha Cachagua",
+     "Pinguins-de-humboldt, lobos-marinhos e aves costeiras",
+     "Cavalgada guiada de 1h30 pela costa de Papudo: cavalos mansos, sem necessidade de experiência",
+     "Tempo livre na praia de Papudo para almoçar peixes e frutos do mar"
+    ]
+   },
+   "includes": {
+    "es": [
+     "Traslado privado ida y vuelta",
+     "Navegación a Isla Cachagua, con entrada",
+     "Cabalgata con guía",
+     "Guía profesional durante toda la jornada"
+    ],
+    "en": [
+     "Private round-trip transport",
+     "Boat ride to Cachagua Island, admission included",
+     "Guided horseback ride",
+     "Professional guide for the whole day"
+    ],
+    "pt": [
+     "Transporte privado de ida e volta",
+     "Passeio de barco à Ilha Cachagua, com entrada",
+     "Cavalgada com guia",
+     "Guia profissional durante todo o dia"
+    ]
+   },
+   "notIncluded": {
+    "es": [
+     "Almuerzo"
+    ],
+    "en": [
+     "Lunch"
+    ],
+    "pt": [
+     "Almoço"
+    ]
+   },
+   "pickup": {
+    "es": "Recogida en tu hotel entre 7:00 y 7:30, en Providencia, Las Condes y Santiago Centro.",
+    "en": "Hotel pickup between 7:00 and 7:30 a.m. in Providencia, Las Condes and Santiago Centro.",
+    "pt": "Busca no hotel entre 7h e 7h30, em Providencia, Las Condes e Santiago Centro."
+   }
+  },
+  {
+   "id": "valparaiso",
+   "name": "Valparaíso + Viña del Mar",
+   "tagline": "Cerros bohemios y la Ciudad Jardín en un solo día",
+   "cat": "ciudad",
+   "catLabel": "Ciudad",
+   "alt": 40,
+   "altLabel": "0–300 m",
+   "lon": 71.62,
+   "coords": "33°03′S 71°37′O",
+   "km": 120,
+   "drive": "≈ 1 h 40",
+   "season": "Todo el año",
+   "img": "/assets/img/valparaiso.webp",
+   "gallery": [
+    "/assets/img/valparaiso-san-luis.webp"
+   ],
+   "bokun": "1071622",
+   "video": null,
+   "price": {
+    "from": 90,
+    "per": "adult"
+   },
+   "duration": "8–10 h",
+   "langs": "ES · EN · PT",
+   "groupMax": 18,
+   "ages": "3–80",
+   "ta": "https://www.tripadvisor.com/AttractionProductReview-g294305-d32719524-Valparaiso_and_Vina_del_Mar_Full_Day_Tour_from_Santiago-Santiago_Santiago_Metropol.html",
+   "intro": "Recorre la vibrante Valparaíso, con sus cerros, ascensores y murales de estilo inconfundiblemente bohemio, y la encantadora Viña del Mar, la Ciudad Jardín de la costa chilena.",
+   "highlights": {
+    "es": [
+     "Caminata por los cerros Alegre y Concepción",
+     "Plaza Sotomayor, frente al edificio de la Armada",
+     "El Reloj de Flores y el moái de Viña del Mar",
+     "Dos horas libres en la playa de Reñaca para almorzar"
+    ],
+    "en": [
+     "Walking tour of Cerro Alegre and Cerro Concepción",
+     "Plaza Sotomayor, facing the Chilean Navy building",
+     "Viña del Mar's Flower Clock and its Easter Island moai",
+     "Two free hours at Reñaca beach for lunch"
+    ],
+    "pt": [
+     "Caminhada pelos morros Alegre e Concepción",
+     "Praça Sotomayor, diante do edifício da Marinha",
+     "O Relógio de Flores e o moai de Viña del Mar",
+     "Duas horas livres na praia de Reñaca para almoçar"
+    ]
+   },
+   "includes": {
+    "es": [
+     "Traslado compartido ida y vuelta",
+     "Recogida en tu hotel",
+     "Guía multilingüe"
+    ],
+    "en": [
+     "Shared round-trip transport",
+     "Hotel pickup",
+     "Multilingual guide"
+    ],
+    "pt": [
+     "Transporte compartilhado de ida e volta",
+     "Busca no hotel",
+     "Guia multilíngue"
+    ]
+   },
+   "notIncluded": {
+    "es": [
+     "Almuerzo"
+    ],
+    "en": [
+     "Lunch"
+    ],
+    "pt": [
+     "Almoço"
+    ]
+   },
+   "pickup": {
+    "es": "Recogida en tu hotel: ten todo listo 10–15 minutos antes. El guía te contacta el día anterior.",
+    "en": "Hotel pickup: be ready 10–15 minutes early. Your guide contacts you the day before.",
+    "pt": "Busca no hotel: esteja pronto 10–15 minutos antes. O guia entra em contato na véspera."
+   }
+  },
+  {
+   "id": "casablanca",
+   "name": "Wine Tasting Casablanca",
+   "tagline": "Veramonte y Casas del Bosque, en el valle de los blancos frescos",
+   "cat": "vino",
+   "catLabel": "Viñedos",
+   "alt": 250,
+   "altLabel": "≈ 250 m",
+   "lon": 71.4,
+   "coords": "33°19′S 71°25′O",
+   "km": 75,
+   "drive": "≈ 1 h",
+   "season": "Todo el año",
+   "img": "/assets/img/casas-del-bosque.webp",
+   "gallery": [
+    "/assets/img/vinedo.webp"
+   ],
+   "bokun": "1125035",
+   "video": "OIZ9dGo8AGA",
+   "price": {
+    "from": 200,
+    "per": "adult"
+   },
+   "duration": "8 h",
+   "langs": "ES · EN · PT · FR",
+   "groupMax": 15,
+   "ages": "18–80",
+   "ta": "https://www.tripadvisor.com/AttractionProductReview-g294305-d34062230-Casablanca_Valley_Wine_Tour_with_Tastings_from_Santiago-Santiago_Santiago_Metropol.html",
+   "intro": "Un tour exclusivo por dos de las viñas más destacadas del Valle de Casablanca: Veramonte y Casas del Bosque. Ocho degustaciones de vinos premium, recorrido por los viñedos y la historia de un valle marcado por la brisa del Pacífico.",
+   "highlights": {
+    "es": [
+     "4 vinos premium en Veramonte, maridados con quesos y frutos secos",
+     "Aromas Tour en Casas del Bosque: viñedos, bodega y 4 vinos premium",
+     "Viticultura orgánica y sustentable, contada en terreno",
+     "Paisajes de viñedos entre Santiago y la costa"
+    ],
+    "en": [
+     "4 premium wines at Veramonte, paired with cheese and dried fruit",
+     "Aromas Tour at Casas del Bosque: vineyards, winery and 4 premium wines",
+     "Organic, sustainable winemaking explained on site",
+     "Vineyard landscapes between Santiago and the coast"
+    ],
+    "pt": [
+     "4 vinhos premium na Veramonte, harmonizados com queijos e frutas secas",
+     "Aromas Tour na Casas del Bosque: vinhedos, adega e 4 vinhos premium",
+     "Viticultura orgânica e sustentável explicada no local",
+     "Paisagens de vinhedos entre Santiago e o litoral"
+    ]
+   },
+   "includes": {
+    "es": [
+     "8 degustaciones de vinos premium en dos viñas",
+     "Traslado privado ida y vuelta desde tu hotel",
+     "Entradas a Veramonte y Casas del Bosque"
+    ],
+    "en": [
+     "8 premium wine tastings at two wineries",
+     "Private round-trip transfer from your hotel",
+     "Admission to Veramonte and Casas del Bosque"
+    ],
+    "pt": [
+     "8 degustações de vinhos premium em duas vinícolas",
+     "Traslado privado de ida e volta a partir do seu hotel",
+     "Entradas na Veramonte e na Casas del Bosque"
+    ]
+   },
+   "notIncluded": {
+    "es": [
+     "Almuerzo en el restaurante Tanino (a la carta)"
+    ],
+    "en": [
+     "Lunch at Tanino restaurant (à la carte)"
+    ],
+    "pt": [
+     "Almoço no restaurante Tanino (à la carte)"
+    ]
+   },
+   "pickup": {
+    "es": "Recogida entre 10:45 y 11:00 en hoteles de Providencia, Las Condes, Santiago Centro, Vitacura y Ñuñoa.",
+    "en": "Pickup between 10:45 and 11:00 a.m. from hotels in Providencia, Las Condes, Santiago Centro, Vitacura and Ñuñoa.",
+    "pt": "Busca entre 10h45 e 11h em hotéis de Providencia, Las Condes, Santiago Centro, Vitacura e Ñuñoa."
+   }
+  },
+  {
+   "id": "andes-panoramico",
+   "name": "Andes Panorámico",
+   "tagline": "Tu primer día en la nieve, muy cerca de Santiago",
+   "cat": "montana",
+   "catLabel": "Montaña",
+   "alt": 2550,
+   "altLabel": "2.400–2.700 m",
+   "lon": 70.3,
+   "coords": "33°21′S 70°19′O",
+   "km": 50,
+   "drive": "≈ 1 h 30",
+   "season": "Invierno",
+   "img": "/assets/img/andes-invierno.webp",
+   "gallery": [
+    "/assets/img/treking.webp"
+   ],
+   "bokun": "1154452",
+   "video": "G2KUGzOZFso",
+   "winter": true,
+   "price": {
+    "from": 60,
+    "per": "adult"
+   },
+   "duration": "11 h",
+   "langs": "ES · EN · PT · FR",
+   "groupMax": 18,
+   "ages": "8–80",
+   "ta": "https://www.tripadvisor.com/AttractionProductReview-g294305-d34193562-Panoramic_Andes_Day_Trip_from_Santiago_Valle_Nevado_Farellones-Santiago_Santiago_M.html",
+   "intro": "Sube a la majestuosa cordillera de los Andes, entre 2.400 y 2.700 metros de altura, para recorrer Farellones y Valle Nevado: paisajes nevados y una aventura en la nieve pensada para toda la familia.",
+   "highlights": {
+    "es": [
+     "45 minutos en el pueblo de montaña de Farellones",
+     "Una hora en Valle Nevado, uno de los centros de ski más conocidos de Sudamérica",
+     "Paradas para fotos en la ruta de curvas",
+     "En invierno, paisajes nevados y ambiente alpino"
+    ],
+    "en": [
+     "45 minutes in the mountain village of Farellones",
+     "One hour at Valle Nevado, one of South America's best-known ski resorts",
+     "Photo stops along the winding mountain road",
+     "In winter, snowy landscapes and a true alpine feel"
+    ],
+    "pt": [
+     "45 minutos na vila de montanha de Farellones",
+     "Uma hora em Valle Nevado, uma das estações de esqui mais conhecidas da América do Sul",
+     "Paradas para fotos na estrada de curvas",
+     "No inverno, paisagens nevadas e clima alpino"
+    ]
+   },
+   "includes": {
+    "es": [
+     "Vehículo con aire acondicionado",
+     "Recogida en tu hotel",
+     "Guía durante la jornada"
+    ],
+    "en": [
+     "Air-conditioned vehicle",
+     "Hotel pickup",
+     "Guide for the day"
+    ],
+    "pt": [
+     "Veículo com ar-condicionado",
+     "Busca no hotel",
+     "Guia durante o dia"
+    ]
+   },
+   "notIncluded": {
+    "es": [
+     "Almuerzo"
+    ],
+    "en": [
+     "Lunch"
+    ],
+    "pt": [
+     "Almoço"
+    ]
+   },
+   "pickup": {
+    "es": "Recogida en tu hotel: ten todo listo 10–15 minutos antes. El guía te contacta el día anterior.",
+    "en": "Hotel pickup: be ready 10–15 minutes early. Your guide contacts you the day before.",
+    "pt": "Busca no hotel: esteja pronto 10–15 minutos antes. O guia entra em contato na véspera."
+   }
+  },
+  {
+   "id": "el-yeso",
+   "name": "Embalse El Yeso + Picnic",
+   "tagline": "La joya turquesa del Cajón del Maipo",
+   "cat": "montana",
+   "catLabel": "Montaña",
+   "alt": 2500,
+   "altLabel": "≈ 2.500 m",
+   "lon": 70.08,
+   "coords": "33°40′S 70°05′O",
+   "km": 95,
+   "drive": "≈ 2 h 30",
+   "season": "Primavera a otoño",
+   "img": "/assets/img/embalse-yeso.webp",
+   "gallery": [
+    "/assets/video/X4M6JHCF96A-v.webp"
+   ],
+   "bokun": "1097140",
+   "video": "X4M6JHCF96A",
+   "featured": true,
+   "price": {
+    "from": 55,
+    "per": "adult"
+   },
+   "duration": "10 h",
+   "intro": "Una experiencia en plena cordillera: el imponente Embalse El Yeso, rodeado de montañas nevadas, con un picnic frente al agua turquesa como pausa del día.",
+   "highlights": {
+    "es": [
+     "Ruta por el Cajón del Maipo y San José de Maipo",
+     "El embalse y sus miradores a ≈ 2.500 m",
+     "Picnic con vista a la cordillera",
+     "Grupos pequeños y guías comprometidos"
+    ],
+    "en": [
+     "The drive through the Cajón del Maipo and San José de Maipo",
+     "The reservoir and its lookouts at ≈ 2,500 m",
+     "Picnic with views of the Andes",
+     "Small groups and dedicated guides"
+    ],
+    "pt": [
+     "Estrada pelo Cajón del Maipo e San José de Maipo",
+     "A represa e seus mirantes a ≈ 2.500 m",
+     "Piquenique com vista para a cordilheira",
+     "Grupos pequenos e guias comprometidos"
+    ]
+   },
+   "includes": {
+    "es": [
+     "Transporte ida y vuelta desde Santiago",
+     "Picnic",
+     "Guía durante la jornada"
+    ],
+    "en": [
+     "Round-trip transport from Santiago",
+     "Picnic",
+     "Guide for the day"
+    ],
+    "pt": [
+     "Transporte de ida e volta a partir de Santiago",
+     "Piquenique",
+     "Guia durante o dia"
+    ]
+   }
+  },
+  {
+   "id": "el-yeso-termas",
+   "name": "El Yeso + Termas de Colina",
+   "tagline": "Embalse, pozones termales y picnic en un mismo día",
+   "cat": "montana",
+   "catLabel": "Montaña",
+   "alt": 2600,
+   "altLabel": "≈ 2.500 m",
+   "lon": 70,
+   "coords": "33°50′S 69°59′O",
+   "km": 110,
+   "drive": "≈ 3 h",
+   "season": "Primavera a otoño",
+   "img": "/assets/img/termas-colina.webp",
+   "gallery": [
+    "/assets/img/embalse-yeso.webp"
+   ],
+   "bokun": "1101765",
+   "video": null,
+   "price": {
+    "from": 95,
+    "per": "adult"
+   },
+   "duration": "10–12 h",
+   "ta": null,
+   "intro": "Explora el Embalse El Yeso, relájate en los pozones naturales de las Termas de Colina y disfruta un picnic con vista a la cordillera. Naturaleza, bienestar y descanso lejos del ritmo de la ciudad.",
+   "highlights": {
+    "es": [
+     "Embalse El Yeso y sus miradores",
+     "Baño en los pozones termales de Colina",
+     "Picnic con vista a la cordillera",
+     "Una jornada de desconexión total"
+    ],
+    "en": [
+     "El Yeso Reservoir and its lookouts",
+     "A soak in the Colina hot spring pools",
+     "Picnic with views of the Andes",
+     "A day to fully switch off"
+    ],
+    "pt": [
+     "Represa El Yeso e seus mirantes",
+     "Banho nas piscinas termais de Colina",
+     "Piquenique com vista para a cordilheira",
+     "Um dia de desconexão total"
+    ]
+   },
+   "includes": {
+    "es": [
+     "Transporte ida y vuelta desde Santiago",
+     "Picnic",
+     "Guía durante la jornada"
+    ],
+    "en": [
+     "Round-trip transport from Santiago",
+     "Picnic",
+     "Guide for the day"
+    ],
+    "pt": [
+     "Transporte de ida e volta a partir de Santiago",
+     "Piquenique",
+     "Guia durante o dia"
+    ]
+   }
+  },
+  {
+   "id": "portillo",
+   "name": "Portillo + Laguna del Inca",
+   "tagline": "La leyenda de los Andes, junto a la frontera con Argentina",
+   "cat": "montana",
+   "catLabel": "Montaña",
+   "alt": 2880,
+   "altLabel": "2.880 m",
+   "lon": 70.13,
+   "coords": "32°50′S 70°08′O",
+   "km": 160,
+   "drive": "≈ 2 h 30",
+   "season": "Invierno",
+   "img": "/assets/img/portillo.webp",
+   "gallery": [
+    "/assets/img/portillo-b.webp"
+   ],
+   "bokun": "1174960",
+   "video": "zyk3VhBa5gk",
+   "winter": true,
+   "price": {
+    "from": 80,
+    "per": "adult"
+   },
+   "duration": "10 h",
+   "langs": "ES · EN · PT · FR · IT",
+   "groupMax": 25,
+   "ages": "8–70",
+   "ta": "https://www.tripadvisor.com/AttractionProductReview-g294305-d34263259-Portillo_Laguna_Del_Inca_Full_Day_Tour_from_Santiago-Santiago_Santiago_Metropolita.html",
+   "intro": "Una aventura en uno de los paisajes más impresionantes de los Andes: el histórico hotel y centro de ski Portillo y la deslumbrante Laguna del Inca, muy cerca de la frontera con Argentina.",
+   "highlights": {
+    "es": [
+     "Monumento a la Victoria de Chacabuco y el Salto del Soldado",
+     "Los Caracoles: más de 30 curvas camino a la frontera",
+     "Portillo, el centro de ski más antiguo de Sudamérica",
+     "Una hora en la Laguna del Inca, con tiempo para jugar en la nieve"
+    ],
+    "en": [
+     "The Chacabuco Victory Monument and Salto del Soldado",
+     "Los Caracoles: more than 30 hairpin bends towards the border",
+     "Portillo, the oldest ski resort in South America",
+     "An hour at Laguna del Inca, with time to play in the snow"
+    ],
+    "pt": [
+     "Monumento à Vitória de Chacabuco e o Salto del Soldado",
+     "Los Caracoles: mais de 30 curvas rumo à fronteira",
+     "Portillo, a estação de esqui mais antiga da América do Sul",
+     "Uma hora na Laguna del Inca, com tempo para brincar na neve"
+    ]
+   },
+   "includes": {
+    "es": [
+     "Vehículo con aire acondicionado",
+     "Traslado ida y vuelta desde tu hotel",
+     "Picnic con productos locales",
+     "Agua embotellada"
+    ],
+    "en": [
+     "Air-conditioned vehicle",
+     "Round-trip transport from your hotel",
+     "Picnic with local products",
+     "Bottled water"
+    ],
+    "pt": [
+     "Veículo com ar-condicionado",
+     "Transporte de ida e volta a partir do seu hotel",
+     "Piquenique com produtos locais",
+     "Água mineral"
+    ]
+   },
+   "notIncluded": {
+    "es": [
+     "Arriendo de equipo de nieve (chaqueta, pantalón, botas, guantes, antiparras)",
+     "Almuerzo"
+    ],
+    "en": [
+     "Snow gear rental (jacket, trousers, boots, gloves, goggles)",
+     "Lunch"
+    ],
+    "pt": [
+     "Aluguel de roupa de neve (jaqueta, calça, botas, luvas, óculos)",
+     "Almoço"
+    ]
+   },
+   "pickup": {
+    "es": "Recogida en hoteles de Santiago Centro, Providencia, Las Condes y Vitacura; fuera de esa zona se coordina un punto de encuentro céntrico.",
+    "en": "Pickup from hotels in Santiago Centro, Providencia, Las Condes and Vitacura; outside that area, a central meeting point is arranged.",
+    "pt": "Busca em hotéis de Santiago Centro, Providencia, Las Condes e Vitacura; fora dessa área, combinamos um ponto de encontro central."
+   }
+  },
+  {
+   "id": "papudo-invierno",
+   "groupLabel": {
+    "es": "Temporada de invierno",
+    "en": "Winter season",
+    "pt": "Temporada de inverno"
+   },
+   "name": {
+    "es": "Papudo de invierno: pingüinos y cabalgata",
+    "en": "Papudo Winter: Penguins & Horseback Ride",
+    "pt": "Papudo de inverno: pinguins e cavalgada"
+   },
+   "tagline": {
+    "es": "Navegación a Isla Lobos y cabalgata frente al Pacífico, para tu grupo",
+    "en": "A boat trip to Isla Lobos and a coastal ride, just for your group",
+    "pt": "Navegação à Ilha Lobos e cavalgada de frente para o Pacífico, para o seu grupo"
+   },
+   "cat": "costa",
+   "catLabel": "Costa y fauna",
+   "alt": 0,
+   "altLabel": "0 m",
+   "lon": 71.45,
+   "coords": "32°30′S 71°27′O",
+   "km": 170,
+   "drive": "≈ 2 h",
+   "season": "Invierno",
+   "winter": true,
+   "img": "/assets/img/pinguinos.webp",
+   "gallery": [
+    "/assets/img/fauna-isla-lobos.webp",
+    "/assets/img/papudo-drone-2.webp",
+    "/assets/img/cabalgata-costa.webp"
+   ],
+   "bokun": null,
+   "ta": null,
+   "video": null,
+   "price": {
+    "from": 95,
+    "per": "group"
+   },
+   "duration": "6+ h",
+   "intro": {
+    "es": "La escapada perfecta para reconectar con la naturaleza en temporada de invierno: navegación hacia los roqueríos de Isla Lobos para ver pingüinos de Humboldt, lobos marinos y aves costeras, y después una cabalgata guiada por los senderos que bordean el océano.",
+    "en": "The perfect winter escape to reconnect with nature: a boat trip to the rocky shores of Isla Lobos to see Humboldt penguins, sea lions and coastal birds, followed by a guided horseback ride along trails that hug the ocean.",
+    "pt": "A escapada perfeita para se reconectar com a natureza no inverno: navegação até os rochedos da Ilha Lobos para ver pinguins-de-humboldt, lobos-marinhos e aves costeiras e, depois, uma cavalgada guiada pelas trilhas à beira do oceano."
+   },
+   "highlights": {
+    "es": [
+     "Navegación con chaleco salvavidas hacia Isla Lobos",
+     "Pingüinos de Humboldt, lobos marinos, cormoranes, pelícanos y gaviotas",
+     "Cabalgata guiada desde Playa Los Lilenes: caballos mansos, no necesitas experiencia",
+     "Tiempo libre en la playa de Papudo para almorzar pescados, mariscos y empanadas"
+    ],
+    "en": [
+     "Boat trip, with life jackets, to Isla Lobos",
+     "Humboldt penguins, sea lions, cormorants, pelicans and gulls",
+     "Guided horseback ride from Playa Los Lilenes: calm horses, no experience needed",
+     "Free time on Papudo beach for fish, seafood and empanadas"
+    ],
+    "pt": [
+     "Navegação com colete salva-vidas até a Ilha Lobos",
+     "Pinguins-de-humboldt, lobos-marinhos, cormorões, pelicanos e gaivotas",
+     "Cavalgada guiada a partir da Playa Los Lilenes: cavalos mansos, sem necessidade de experiência",
+     "Tempo livre na praia de Papudo para comer peixes, frutos do mar e empanadas"
+    ]
+   },
+   "includes": {
+    "es": [
+     "Transporte privado ida y vuelta",
+     "Recogida en tu hotel en Santiago (comunas seleccionadas)",
+     "Navegación y cabalgata con guía",
+     "Binoculares en préstamo"
+    ],
+    "en": [
+     "Private round-trip transport",
+     "Hotel pickup in Santiago (selected districts)",
+     "Guided boat trip and horseback ride",
+     "Binoculars on loan"
+    ],
+    "pt": [
+     "Transporte privado de ida e volta",
+     "Busca no hotel em Santiago (bairros selecionados)",
+     "Navegação e cavalgada com guia",
+     "Binóculos emprestados"
+    ]
+   },
+   "notIncluded": {
+    "es": [
+     "Almuerzo"
+    ],
+    "en": [
+     "Lunch"
+    ],
+    "pt": [
+     "Almoço"
+    ]
+   },
+   "pickup": {
+    "es": "Recogida en la puerta de tu hotel en Santiago (comunas seleccionadas).",
+    "en": "Pickup at your hotel door in Santiago (selected districts).",
+    "pt": "Busca na porta do seu hotel em Santiago (bairros selecionados)."
+   },
+   "notes": {
+    "es": "Precio por grupo. El horario y el tamaño máximo del grupo se confirman al reservar.",
+    "en": "Price per group. Schedule and maximum group size are confirmed when you book.",
+    "pt": "Preço por grupo. O horário e o tamanho máximo do grupo são confirmados na reserva."
+   }
+  },
+  {
+   "id": "santiago-walk",
+   "name": {
+    "es": "Santiago a pie: historia y cultura",
+    "en": "Santiago on Foot: History & Culture",
+    "pt": "Santiago a pé: história e cultura"
+   },
+   "tagline": {
+    "es": "Medio día por el centro histórico, de Plaza de Armas a Lastarria",
+    "en": "Half a day in the historic centre, from Plaza de Armas to Lastarria",
+    "pt": "Meio dia pelo centro histórico, da Plaza de Armas a Lastarria"
+   },
+   "cat": "ciudad",
+   "catLabel": "Ciudad",
+   "alt": 570,
+   "altLabel": "570 m",
+   "lon": 70.65,
+   "coords": "33°26′S 70°39′O",
+   "km": 0,
+   "drive": null,
+   "meetShort": "Plaza de Armas",
+   "season": "Todo el año",
+   "img": "/assets/img/walking-1.webp",
+   "gallery": [
+    "/assets/img/walking-2.webp",
+    "/assets/img/walking-3.webp"
+   ],
+   "bokun": null,
+   "video": null,
+   "price": {
+    "from": 27,
+    "per": "adult"
+   },
+   "duration": "3 h",
+   "langs": "ES · EN · PT",
+   "groupMax": 30,
+   "ages": "5–80",
+   "ta": "https://www.tripadvisor.com/AttractionProductReview-g294305-d34308096-Santiago_Half_Day_Culture_Walking_Tour-Santiago_Santiago_Metropolitan_Region.html",
+   "intro": {
+    "es": "Descubre Santiago más allá de la ruta turística típica, en una caminata que mezcla historia, cultura y mirada local. Un guía apasionado te cuenta el pasado y el presente de Chile entre rincones escondidos, barrios con vida y miradores.",
+    "en": "Discover Santiago beyond the usual tourist route on a walk that blends history, culture and local insight. A passionate guide tells the story of Chile's past and present through hidden corners, lively neighbourhoods and viewpoints.",
+    "pt": "Descubra Santiago além do roteiro turístico tradicional, numa caminhada que mistura história, cultura e olhar local. Um guia apaixonado conta o passado e o presente do Chile entre cantinhos escondidos, bairros animados e mirantes."
+   },
+   "highlights": {
+    "es": [
+     "Plaza de Armas, el corazón histórico de Santiago",
+     "El Palacio de Tribunales, en la Plaza Montt-Varas",
+     "La Moneda y su historia, del siglo XVIII al golpe de 1973",
+     "Barrio París-Londres y la vista desde la Terraza Neptuno del cerro Santa Lucía",
+     "Cierre en el barrio Lastarria, entre cafés y galerías"
+    ],
+    "en": [
+     "Plaza de Armas, Santiago's historic heart",
+     "The Palace of Justice on Plaza Montt-Varas",
+     "La Moneda and its history, from the 18th century to the 1973 coup",
+     "The París-Londres district and the view from Santa Lucía Hill's Neptune Terrace",
+     "Finish in Lastarria, among cafés and galleries"
+    ],
+    "pt": [
+     "Plaza de Armas, o coração histórico de Santiago",
+     "O Palácio da Justiça, na Praça Montt-Varas",
+     "La Moneda e sua história, do século XVIII ao golpe de 1973",
+     "O bairro París-Londres e a vista do Terraço Netuno, no cerro Santa Lucía",
+     "Encerramento no bairro Lastarria, entre cafés e galerias"
+    ]
+   },
+   "includes": {
+    "es": [
+     "Guía profesional",
+     "Recorrido guiado a pie",
+     "Contexto histórico y cultural"
+    ],
+    "en": [
+     "Professional guide",
+     "Guided walking tour",
+     "Historical and cultural insights"
+    ],
+    "pt": [
+     "Guia profissional",
+     "Roteiro guiado a pé",
+     "Contexto histórico e cultural"
+    ]
+   },
+   "notIncluded": {
+    "es": [
+     "Comidas"
+    ],
+    "en": [
+     "Meals"
+    ],
+    "pt": [
+     "Refeições"
+    ]
+   },
+   "pickup": {
+    "es": "Encuentro frente a la Catedral Metropolitana, en Plaza de Armas: busca al guía con el letrero de Brothers Tours y llega 10 minutos antes. El recorrido termina en el barrio Lastarria.",
+    "en": "Meet in front of the Metropolitan Cathedral on Plaza de Armas: look for the guide with the Brothers Tours sign and arrive 10 minutes early. The walk ends in the Lastarria neighbourhood.",
+    "pt": "Encontro em frente à Catedral Metropolitana, na Plaza de Armas: procure o guia com a placa da Brothers Tours e chegue 10 minutos antes. O roteiro termina no bairro Lastarria."
+   }
+  }
+ ],
+ "videos": [
+  {
+   "id": "1IGYCi15ZgA",
+   "title": "Zapallar & Papudo: pingüinos de Humboldt y cabalgata",
+   "tag": "Costa",
+   "vertical": true,
+   "thumb": "/assets/video/1IGYCi15ZgA-v.webp",
+   "tour": "papudo-costa"
+  },
+  {
+   "id": "X4M6JHCF96A",
+   "title": "Embalse El Yeso, la joya del Cajón del Maipo",
+   "tag": "Montaña",
+   "vertical": true,
+   "thumb": "/assets/video/X4M6JHCF96A-v.webp",
+   "tour": "el-yeso"
+  },
+  {
+   "id": "zyk3VhBa5gk",
+   "title": "Portillo & Laguna del Inca",
+   "tag": "Montaña",
+   "vertical": true,
+   "thumb": "/assets/video/zyk3VhBa5gk-v.webp",
+   "tour": "portillo"
+  },
+  {
+   "id": "G2KUGzOZFso",
+   "title": "Andes Panorámico: la cordillera como nunca",
+   "tag": "Invierno",
+   "vertical": true,
+   "thumb": "/assets/video/G2KUGzOZFso-v.webp",
+   "tour": "andes-panoramico"
+  },
+  {
+   "id": "OIZ9dGo8AGA",
+   "title": "Tour viñedos: Maipo & Casablanca",
+   "tag": "Viñedos",
+   "vertical": true,
+   "thumb": "/assets/video/OIZ9dGo8AGA-v.webp",
+   "tour": "casablanca"
+  },
+  {
+   "id": "xavXEoM3r4s",
+   "title": "Zapallar: aventura en la costa norte",
+   "tag": "Costa",
+   "vertical": true,
+   "thumb": "/assets/video/xavXEoM3r4s-v.webp"
+  },
+  {
+   "id": "Qd_mnvuu1BM",
+   "title": "¿Quién está detrás de Brothers Tours?",
+   "tag": "Nosotros",
+   "vertical": true,
+   "thumb": "/assets/video/Qd_mnvuu1BM-v.webp"
+  },
+  {
+   "id": "FvQJ63kWq9I",
+   "title": "Descobrir o Chile com paixão",
+   "tag": "Português",
+   "vertical": true,
+   "thumb": "/assets/video/FvQJ63kWq9I-v.webp"
+  },
+  {
+   "id": "WWLm87HBKJU",
+   "title": "Brothers Tours en FITUR Madrid 2026",
+   "tag": "Noticias",
+   "vertical": true,
+   "thumb": "/assets/video/WWLm87HBKJU-v.webp"
+  }
+ ],
+ "reviews": [
+  {
+   "name": "Andrea Cruz",
+   "date": "06/02/2026",
+   "tour": "Zapallar + Papudo",
+   "text": "El mejor tour que he hecho desde Santiago. Nati, una súper guía 100% preparada, estuvo pendiente de nosotros y nos explicó un montón de curiosidades sobre los pingüinos. Realmente vale muchísimo la pena."
+  },
+  {
+   "name": "Paola Núñez",
+   "date": "29/01/2026",
+   "tour": "Zapallar + Papudo",
+   "text": "Súper recomendados. Puntuales, amables. Hice el tour con mis 3 adolescentes y regresamos todos felices. La cabalgata maravillosa, los caballos mansos y paisajes espectaculares."
+  },
+  {
+   "name": "Madais Molina",
+   "date": "06/02/2026",
+   "tour": "Zapallar + Papudo",
+   "text": "Ver los pingüinos fue algo muy especial y emocionante. Todo estuvo bien organizado; la guía Nati fue un amor, muy cercana y siempre atenta. Y el chofer, un 7 también."
+  },
+  {
+   "name": "Adán Quero",
+   "date": "05/02/2026",
+   "tour": "Tour grupal",
+   "text": "Sentí que fue una salida con un grupo de amigos de toda la vida. Pude compartir con personas de otros países e hicimos de este viaje un momento súper grato."
+  },
+  {
+   "name": "Wendy López",
+   "date": "07/02/2026",
+   "tour": "Cabalgata",
+   "text": "Excelente experiencia, la chica súper amable, la cabalgata fue increíble, la vista es hermosa y los caballos muy tranquilos."
+  },
+  {
+   "name": "Emir López",
+   "date": "08/02/2026",
+   "tour": "Tour grupal",
+   "text": "Fue una muy bonita experiencia y los precios son muy asequibles."
+  }
+ ],
+ "team": [
+  {
+   "name": "Philippe Du Monceau",
+   "role": "CEO y cofundador"
+  },
+  {
+   "name": "Juan de Dios Du Monceau",
+   "role": "Gerente y cofundador"
+  },
+  {
+   "name": "Natalia Vergara",
+   "role": "Jefa de operaciones y guía"
+  },
+  {
+   "name": "Maximiliano Villalba",
+   "role": "Fotógrafo y biólogo"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+/* Alturas en los puntos del mapa (rama maggiore) */
+#mapSvg .pin .lbl-alt{font-family:var(--f-body);font-weight:600;font-size:12.5px;text-transform:none;letter-spacing:0;fill:var(--sol);paint-order:stroke;stroke:#091a2ed9;stroke-width:3px;stroke-linejoin:round;pointer-events:none}
