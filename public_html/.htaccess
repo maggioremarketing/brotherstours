@@ -1,0 +1,128 @@
+# Brothers Tours: sitio estático (Astro) en hosting cPanel (Apache / LiteSpeed)
+# Este archivo va en la raíz del sitio (public_html), junto a index.html.
+
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddDefaultCharset UTF-8
+AddType image/webp .webp
+AddType application/xml .xml
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 1) www → sin www (siempre en https)
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L,NE]
+
+  # 2) http → https (no aplica a pruebas locales)
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:\d+)?$
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L,NE]
+
+  # 3) Páginas del WordPress anterior → su lugar en el sitio nuevo
+  #    Los tours conservan su URL de WordPress (son páginas reales en este sitio); solo cambia la del tour de termas
+  RewriteRule ^jornada-unica-en-el-corazon-de-los-andes[^/]*/?$ /tour-el-yeso-termas-de-colina/ [R=301,L]
+  RewriteRule ^servicios-turismo/?$ /#tours [R=301,NE,L]
+  RewriteRule ^nosotros/?$ /#nosotros [R=301,NE,L]
+  RewriteRule ^contacto/?$ /#contacto [R=301,NE,L]
+  RewriteRule ^(inicio|2359-2)/?$ / [R=301,L]
+
+  # Versiones en inglés y portugués: el sitio tiene /en/ y /pt/ propios.
+  # Las URLs antiguas de WordPress en inglés (/en/…) o portugués (/pt-br/…) que ya no existen → portada de ese idioma
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^en/.+$ /en/ [R=301,L]
+  RewriteRule ^pt-br(/.*)?$ /pt/ [R=301,L]
+
+# Páginas traducidas: ?lang=en|pt → su URL propia (generado por scripts/localize.mjs)
+  RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$)
+  RewriteRule ^$ /en/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=pt(&|$)
+  RewriteRule ^$ /pt/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$)
+  RewriteRule ^sustentabilidad/?$ /en/sustainability/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=pt(&|$)
+  RewriteRule ^sustentabilidad/?$ /pt/sustentabilidade/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$)
+  RewriteRule ^zapallar-papudo-pinguinos-de-humboldt-y-cabalgata/?$ /en/papudo-penguins-horseback-riding-tour/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=pt(&|$)
+  RewriteRule ^zapallar-papudo-pinguinos-de-humboldt-y-cabalgata/?$ /pt/passeio-papudo-pinguins-cavalgada/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$)
+  RewriteRule ^valparaiso-vina-del-mar/?$ /en/valparaiso-vina-del-mar-tour-from-santiago/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=pt(&|$)
+  RewriteRule ^valparaiso-vina-del-mar/?$ /pt/passeio-valparaiso-vina-del-mar/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$)
+  RewriteRule ^wine-tasting-casablanca/?$ /en/casablanca-valley-wine-tour/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=pt(&|$)
+  RewriteRule ^wine-tasting-casablanca/?$ /pt/passeio-vinicolas-vale-de-casablanca/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$)
+  RewriteRule ^andes-panoramico/?$ /en/andes-day-trip-valle-nevado-farellones/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=pt(&|$)
+  RewriteRule ^andes-panoramico/?$ /pt/passeio-valle-nevado-farellones/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$)
+  RewriteRule ^tour-embalse-el-yeso/?$ /en/el-yeso-reservoir-tour-cajon-del-maipo/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=pt(&|$)
+  RewriteRule ^tour-embalse-el-yeso/?$ /pt/passeio-embalse-el-yeso-cajon-del-maipo/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$)
+  RewriteRule ^tour-el-yeso-termas-de-colina/?$ /en/el-yeso-reservoir-colina-hot-springs-tour/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=pt(&|$)
+  RewriteRule ^tour-el-yeso-termas-de-colina/?$ /pt/passeio-el-yeso-termas-valle-de-colina/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$)
+  RewriteRule ^tour-portillo-laguna-del-inca/?$ /en/portillo-laguna-del-inca-day-trip/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=pt(&|$)
+  RewriteRule ^tour-portillo-laguna-del-inca/?$ /pt/passeio-portillo-laguna-del-inca/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$)
+  RewriteRule ^tour-papudo-invierno-pinguinos/?$ /en/papudo-winter-penguin-tour/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=pt(&|$)
+  RewriteRule ^tour-papudo-invierno-pinguinos/?$ /pt/passeio-papudo-inverno-pinguins/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$)
+  RewriteRule ^tour-santiago-a-pie/?$ /en/santiago-walking-tour/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=pt(&|$)
+  RewriteRule ^tour-santiago-a-pie/?$ /pt/city-tour-a-pe-santiago/? [R=301,L]
+
+  # Categorías, feed y etiquetas del blog anterior → listado del blog
+  RewriteRule ^(category|tag|author)/ /blog/ [R=301,L]
+  RewriteRule ^(feed|comments/feed)/?$ /blog/ [R=301,L]
+
+  # Entradas del blog: /slug/ (WordPress) → /blog/slug/ (solo si la entrada existe en el sitio nuevo)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{DOCUMENT_ROOT}/blog/$1/index.html -f
+  RewriteRule ^([a-z0-9-]+)/?$ /blog/$1/ [R=301,L]
+</IfModule>
+
+# Caché: HTML siempre fresco; CSS/JS con nombre versionado por 1 año; imágenes por 30 días
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 hour"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType application/xml "access plus 1 hour"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+</IfModule>
+
+# Compresión
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/xml application/javascript text/javascript image/svg+xml application/ld+json
+</IfModule>
+
+# Cabeceras de seguridad básicas
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php82” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php82___lsphp .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
