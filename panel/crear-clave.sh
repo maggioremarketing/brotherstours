@@ -10,7 +10,7 @@ export PANEL_U="$U" PANEL_P="$P1"
 KEY_LINE=""
 php -r '
 $h = password_hash(getenv("PANEL_P"), PASSWORD_DEFAULT);
-$cfg = "<?php\nreturn [\n  \"usuario\" => " . var_export(getenv("PANEL_U"), true) . ",\n  \"clave_hash\" => " . var_export($h, true) . ",\n  \"anthropic_key\" => \"\", // opcional: clave de API para la traduccion automatica\n];\n";
+$cfg = "<?php\nreturn [\n  \"usuario\" => " . var_export(getenv("PANEL_U"), true) . ",\n  \"clave_hash\" => " . var_export($h, true) . ",\n];\n";
 file_put_contents("config.php", $cfg); chmod("config.php", 0600);
 '
 unset PANEL_U PANEL_P P1 P2

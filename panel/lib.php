@@ -195,21 +195,3 @@ function subir_imagen(array $file, string $raiz, string $base): array {
     $b = imagescale($im, min(800, $w), (int)round($h * min(800, $w) / $w)); imagewebp($b, "$dest-800.webp", 78);
     return ["/assets/img/$slug.webp"];
 }
-
-/** Traduccion automatica propuesta (opcional). Devuelve campos en/pt a partir del espanol. */
-function traducir_con_api(string $clave, array $es, string $destino): array {
-    $nombres = ['en' => 'inglés', 'pt' => 'portugués de Brasil'];
-    $prompt = "Traduce al {$nombres[$destino]} este contenido de una ficha de tour de Brothers Tours (Santiago de Chile). Es marketing turístico: tono cálido y directo, sin inventar datos, conservando cifras, unidades y nombres propios. Devuelve SOLO un objeto JSON con las mismas claves; los valores de lista (highlights, includes, notIncluded) son arrays; los otros, texto.\n\n" . json_encode($es, JSON_UNESCAPED_UNICODE);
-    $ch = curl_init('https://api.anthropic.com/v1/messages');
-    curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_POST => true, CURLOPT_TIMEOUT => 90,
-        CURLOPT_HTTPHEADER => ['content-type: application/json', 'x-api-key: ' . $clave, 'anthropic-version: 2023-06-01'],
-        CURLOPT_POSTFIELDS => json_encode(['model' => 'claude-sonnet-5-5', 'max_tokens' => 4000, 'messages' => [['role' => 'user', 'content' => $prompt]]])]);
-    $r = curl_exec($ch); $code = curl_getinfo($ch, CURLINFO_HTTP_CODE); curl_close($ch);
-    if ($code !== 200) throw new Exception('La traducción automática falló (código ' . $code . ')');
-    $j = json_decode($r, true);
-    $txt = $j['content'][0]['text'] ?? '';
-    if (!preg_match('/\{.*\}/s', $txt, $m)) throw new Exception('Respuesta de traducción inválida');
-    $o = json_decode($m[0], true);
-    if (!is_array($o)) throw new Exception('Respuesta de traducción inválida');
-    return $o;
-}
