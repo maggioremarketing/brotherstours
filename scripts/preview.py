@@ -29,6 +29,7 @@ pat = re.compile(r'''(["'(=`])/(?=(?:%s)(?:[/"'`?#)\s.]|$)|\$\{)''' % alt)
 root = re.compile(r'''(href|action)=(["'])/(["'#?])''')
 
 changed = 0
+base_es = 0
 for d, _, files in os.walk(OUT):
     for f in files:
         if not f.endswith((".html", ".js", ".css")):
@@ -37,6 +38,12 @@ for d, _, files in os.walk(OUT):
         s = open(p, encoding="utf-8").read()
         n = pat.sub(lambda m: m.group(1) + PREFIX + "/", s)
         n = root.sub(lambda m: f'{m.group(1)}={m.group(2)}{PREFIX}/{m.group(3)}', n)
+        if f.endswith(".js"):
+            # Base de rutas por idioma: en español es "" y luego se antepone "/slug/"; debe llevar el prefijo.
+            viejo = "=e===`es`?``:`" + PREFIX + "/${e}`"
+            if viejo in n:
+                n = n.replace(viejo, "=e===`es`?`" + PREFIX + "`:`" + PREFIX + "/${e}`")
+                base_es += 1
         if f.endswith(".html"):
             # El selector de idioma navega a la ruta de los <link hreflang>: que apunte a la vista previa.
             n = re.sub(r'(<link[^>]*hreflang="[^"]*"[^>]*href=")https://brotherstours\.cl/',
@@ -50,4 +57,5 @@ for d, _, files in os.walk(OUT):
 
 open(os.path.join(OUT, "robots.txt"), "w").write("User-agent: *\nDisallow: /\n")
 open(os.path.join(OUT, ".nojekyll"), "w").write("")
+assert base_es == 1, f"regla de base de idioma aplicada {base_es} veces (esperado 1): el JavaScript cambió"
 print(f"vista previa en {OUT}: {changed} archivos reescritos, prefijo {PREFIX}")
