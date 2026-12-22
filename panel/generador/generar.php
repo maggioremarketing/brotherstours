@@ -97,10 +97,10 @@ function render(string $dir, array $sitio, array $ui, array $seo, string $id, st
     $out .= '<meta property="og:site_name" content="Brothers Tours"><meta property="og:type" content="website">';
     $out .= '<meta property="og:url" content="' . $url . '"><meta property="og:title" content="' . ha($S['title']) . '">';
     $out .= '<meta property="og:description" content="' . ha($S['desc']) . '">';
-    $out .= '<meta property="og:image" content="' . SITIO . $t['img'] . '">';
+    $out .= og_image_tags($dir, $t['img'], $S['h1']);
     $out .= '<meta property="og:locale" content="' . $loc[$L] . '">';
     foreach (LANGS as $o) if ($o !== $L) $out .= '<meta property="og:locale:alternate" content="' . $loc[$o] . '">';
-    $out .= '<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.png">';
+    $out .= '<meta name="twitter:card" content="summary_large_image">' . og_twitter_tag($dir, $t['img']) . '<link rel="icon" href="/favicon.png">';
     $out .= '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">';
     $out .= '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Onest:wght@400;500;600&display=swap">';
 
@@ -285,4 +285,21 @@ function video_html(string $dir, array $t, array $S, string $L): string {
     $o .= '<style>.tp-video{position:relative;aspect-ratio:16/9;margin-top:1rem;border-radius:var(--r-md);overflow:hidden;background:#111}.tp-video-btn,.tp-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:none;cursor:pointer}.tp-video-btn img{width:100%;height:100%;object-fit:cover;display:block}.tp-video-play{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(0,0,0,.62);box-shadow:0 0 0 2px #fff}.tp-video-play:after{content:"";position:absolute;left:29px;top:21px;border-left:22px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent}.tp-video-btn:hover .tp-video-play,.tp-video-btn:focus-visible .tp-video-play{background:rgba(0,0,0,.82)}.tp-video-btn:focus-visible{outline:3px solid #fff;outline-offset:-6px}</style>';
     $o .= '<script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".tp-video-btn");if(!b)return;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.yt+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label");b.parentNode.replaceChild(f,b)});</script>';
     return $o;
+}
+
+function og_url(string $dir, string $img): array {
+    $b = preg_replace('/\.webp$/', '', basename($img));
+    $og = '/assets/og/' . $b . '.jpg';
+    return is_file(raiz_web($dir) . $og) ? [SITIO . $og, true] : [SITIO . $img, false];
+}
+
+function og_image_tags(string $dir, string $img, string $alt): string {
+    [$u, $ok] = og_url($dir, $img);
+    $o = '<meta property="og:image" content="' . $u . '">';
+    if ($ok) $o .= '<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="' . ha($alt) . '">';
+    return $o;
+}
+
+function og_twitter_tag(string $dir, string $img): string {
+    return '<meta name="twitter:image" content="' . og_url($dir, $img)[0] . '">';
 }
