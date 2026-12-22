@@ -42,8 +42,19 @@ input::placeholder,textarea::placeholder{color:#5b6b7b}
 /* Hero: mas oscuro a la derecha en escritorio */
 .hero:before{background:linear-gradient(to top,#071420f2 0%,#071420a6 24%,#07142040 48%,#07142000 66%),linear-gradient(to left,#071420cc 0,#071420a6 28%,#07142000 62%),linear-gradient(to bottom,#07142059 0,#07142000 20%)}
 
-/* Mapa: banda mas baja */
+/* Mapa: banda mas baja; en escritorio, mapa a la izquierda y el tour elegido a la derecha */
 .map-band{padding-block:clamp(2rem,4vw,3.2rem)}
+@media (width>1080px){
+  .map-band .chile-map{max-width:var(--wrap);grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:clamp(2rem,6vw,6rem);row-gap:1.2rem;align-items:center}
+  .map-band .map-head{grid-column:1/-1;border-bottom:1px solid #ffffff2e;padding-bottom:.8rem;font-size:1rem}
+  .map-band #mapSvg{grid-column:1;grid-row:2;max-height:560px;max-width:600px;justify-self:center}
+  .map-band .map-caption{grid-column:2;grid-row:2;height:auto}
+  .map-band .map-caption>.map-card{position:static;flex-direction:column;align-items:stretch;gap:1.1rem;padding:1rem 1rem 1.4rem}
+  .map-band .map-card img{width:100%;height:auto;aspect-ratio:3/2}
+  .map-band .map-card strong{font-size:2rem}
+  .map-band .map-card .hint{font-size:1rem}
+  .map-band .map-card .mono{font-size:.95rem}
+}
 
 /* Hero apilado: foto completa arriba, texto debajo sobre tinta */
 @media (width<=1080px){
