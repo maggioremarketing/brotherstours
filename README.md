@@ -43,3 +43,13 @@ Si se recupera el proyecto Astro, esta carpeta pasa a ser solo una referencia pa
 - Las rutas `/en/<algo que no existe>` redirigen con 301 a `/en/`; son una regla deliberada del `.htaccess`
   para las URL del WordPress anterior.
 - El blog y las políticas existen solo en español; las portadas en inglés y portugués enlazan a `/blog/?lang=en|pt`.
+
+## Vista previa (rama `maggiore`)
+
+- Los cambios de Maggiore van en la rama `maggiore`; `main` queda como espejo de lo publicado.
+- Vista local: servir `public_html/` en cualquier servidor estático (por ejemplo `python3 -m http.server` dentro de la carpeta).
+- Vista pública: https://maggioremarketing.github.io/brotherstours/ sale de la rama `gh-pages`, que se genera con
+  `scripts/preview.py <carpeta-de-salida>` (antepone `/brotherstours` a las rutas absolutas, incluidas las que arma
+  el JavaScript, y marca todo `noindex`). El script falla a propósito si el JavaScript cambia de forma.
+- GitHub Pages exige repo público. Para apagar el enlace: volver el repo a privado.
+- Los archivos de `_astro/` llevan hash en el nombre y Pages los cachea 10 minutos: tras republicar, recargar sin caché.
