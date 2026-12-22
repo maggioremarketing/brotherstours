@@ -49,6 +49,7 @@ AddType application/xml .xml
   RewriteRule ^sustentabilidad/?$ /en/sustainability/? [R=301,L]
   RewriteCond %{QUERY_STRING} (^|&)lang=pt(&|$)
   RewriteRule ^sustentabilidad/?$ /pt/sustentabilidade/? [R=301,L]
+  # BEGIN paseos (generado por el panel)
   RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$)
   RewriteRule ^zapallar-papudo-pinguinos-de-humboldt-y-cabalgata/?$ /en/papudo-penguins-horseback-riding-tour/? [R=301,L]
   RewriteCond %{QUERY_STRING} (^|&)lang=pt(&|$)
@@ -85,6 +86,7 @@ AddType application/xml .xml
   RewriteRule ^tour-santiago-a-pie/?$ /en/santiago-walking-tour/? [R=301,L]
   RewriteCond %{QUERY_STRING} (^|&)lang=pt(&|$)
   RewriteRule ^tour-santiago-a-pie/?$ /pt/city-tour-a-pe-santiago/? [R=301,L]
+  # END paseos
 
   # Categorías, feed y etiquetas del blog anterior → listado del blog
   RewriteRule ^(category|tag|author)/ /blog/ [R=301,L]
